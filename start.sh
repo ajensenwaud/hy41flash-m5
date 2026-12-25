@@ -17,6 +17,7 @@ free=$(vm_stat | awk -v p="$page" '/Pages (free|inactive|speculative|purgeable)/
 
 args=(serve "$MODEL_DIR" --host "$HOST" --port "$PORT" --context "$CONTEXT" --name "$SERVED_NAME")
 [[ "$DRAFTER" == 1 ]] || args+=(--no-drafts)
+[[ "$VISION" == 1 ]] && args+=(--vision)
 [[ -z "$API_KEY" ]] || export TENSORFOLD_API_KEY="$API_KEY"
 
 export TF_HY4_DRAFT_BITS="$DRAFT_BITS"

@@ -4,7 +4,7 @@ Tencent's Hy4.1-flash (42 layers, 512 experts a layer) on a single 128 GB MacBoo
 drafter and a 1M context window.
 
 Status: working, not published. The engine changes and the model pack are not public yet, so this only runs on the
-machine it was made on. Text only for now; image input is next.
+machine it was made on.
 
 ## Running it
 
@@ -18,6 +18,7 @@ scripts/prepare.sh        # compile TensorFold's server
 
 - Loading takes about three minutes.
 - Settings live in `scripts/config.sh`. Override them in `scripts/local.sh`.
+- Reads PNG pictures, four a request. `VISION=0 ./start.sh` turns that off.
 - `CONTEXT=262144 ./start.sh` leaves more memory for other apps.
 
 ## Model
@@ -28,7 +29,7 @@ scripts/prepare.sh        # compile TensorFold's server
 | Everything else | MLX 4-bit |
 | Drafter | bf16 on disk, 8-bit once loaded |
 | Size on disk | 104 GiB, of which 35 GiB is a lookup table that stays on the SSD |
-| Memory at 1M context | 86.4 GiB (measured before the last prompt changes) |
+| Memory at 1M context | 87.1 GiB with pictures on, just after loading |
 
 ## Speed
 
@@ -62,6 +63,8 @@ The MMLU gap is probably real: the 3-bit experts cost a little knowledge. The ot
 
 ## Known limits
 
+- JPEG and WebP pictures need libjpeg-turbo and libwebp, which this recipe does not install. No video.
+- Small print can be "corrected": it read "soup nozzle" as "soup noodle". The image maths checks out against Tencent's.
 - With thinking off, TensorFold still tells the model to think hard, and replies fall apart. The fix is
   [TensorFold #11640](https://github.com/ashhart/TensorFold/pull/11640). Thinking on, the default, works.
 - A reused prompt can word its answer differently from a freshly read one: long prompts round slightly differently.

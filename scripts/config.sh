@@ -19,6 +19,7 @@ API_KEY="${API_KEY:-}"
 CONTEXT="${CONTEXT:-1048576}"
 DRAFTER="${DRAFTER:-1}"                        # 1: the model's own DFly drafter
 DRAFT_BITS="${DRAFT_BITS:-8}"                  # the drafter's weights: 8 (fastest), 4 or 16
+VISION="${VISION:-1}"                          # 1: read pictures (PNG; JPEG and WebP need extra libraries)
 MIN_FREE_GIB="${MIN_FREE_GIB:-95}"             # start.sh refuses a Mac with less memory to spare than this
 
 # --- state ---------------------------------------------------------------------------------------------------------
