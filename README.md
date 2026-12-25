@@ -38,16 +38,15 @@ Greedy, one conversation, thinking off, at the end of each fill.
 
 | Context | Writing code | Short answer | Prose | Reading the stretch up to there |
 |---|---|---|---|---|
-| 32K | 66 tok/s | 56 tok/s | 36 tok/s | 866 tok/s |
-| 128K | 68 | 47 | 36 | 797 |
-| 256K | 66 | 51 | 30 | 781 |
-| 512K * | 69 | 45 | 39 | 647 |
-| 1M * | 67 | 43 | 38 | 589 |
+| 32K | 68 tok/s | 51 tok/s | 35 tok/s | 757 tok/s |
+| 128K | 70 | 42 | 30 | 731 |
+| 256K | 65 | 44 | 31 | 717 |
+| 512K | 58 | 43 | 34 | 598 |
+| 1M | 62 | 47 | 34 | 581 |
 
-\* Measured before the last three prompt changes, so reading should now be faster there.
-
+- The same prompt gives the same answer, read fresh or reused, with the drafter or without.
 - Speeds move with the text: the drafter guesses code well and prose badly.
-- Without the drafter it writes about 41 tok/s on short prompts.
+- Without the drafter it writes about 35 tok/s on short prompts.
 - The Mac slows by about 18 % under sustained load, then recovers.
 
 ## Quality
@@ -69,7 +68,6 @@ The MMLU gap is probably real: the 3-bit experts cost a little knowledge. The ot
 - Small print can be "corrected": it read "soup nozzle" as "soup noodle". The image maths checks out against Tencent's.
 - With thinking off, TensorFold still tells the model to think hard, and replies fall apart. The fix is
   [TensorFold #11640](https://github.com/ashhart/TensorFold/pull/11640). Thinking on, the default, works.
-- A reused prompt can word its answer differently from a freshly read one: long prompts round slightly differently.
 
 ## What is here
 

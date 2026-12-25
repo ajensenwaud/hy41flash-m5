@@ -36,7 +36,8 @@ AFFINE = re.compile(
     r"|mlp\.(shared_experts\.)?(gate|up|down)_proj|mlp\.routed_expert_(down|up)_proj"
     r"|engram_layer\.(value_proj|key_projs\.\d+)))\.weight$")
 SIDE_FILES = ("tokenizer.json", "tokenizer_config.json", "special_tokens_map.json", "chat_template.jinja",
-              "generation_config.json", "preprocessor_config.json", "video_preprocessor_config.json", "LICENSE")
+              "generation_config.json", "processor_config.json", "preprocessor_config.json",
+              "video_preprocessor_config.json", "LICENSE")
 
 
 def expert_bits(expert, proj):
