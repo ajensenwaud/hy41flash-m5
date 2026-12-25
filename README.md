@@ -3,22 +3,23 @@
 Tencent's Hy4.1-flash (42 layers, 512 experts a layer) on a single 128 GB MacBook Pro, with the model's own
 drafter and a 1M context window.
 
-Status: working, not published. The engine changes and the model pack are not public yet, so this only runs on the
-machine it was made on.
+Status: working. The engine changes are on [a TensorFold branch](https://github.com/ajensenwaud/TensorFold/tree/hy41-flash-exl3),
+not in TensorFold itself yet. The model pack is not public yet, so for now this only runs where the pack was made.
 
 ## Running it
 
 Needs an M5 Max with 128 GB, Zig 0.17.0 and Xcode's Metal toolchain.
 
 ```bash
-scripts/prepare.sh        # compile TensorFold's server
+brew install webp         # optional: WebP pictures
+scripts/prepare.sh        # compile TensorFold's server, fetch the JPEG library it needs
 ./start.sh                # OpenAI API on 127.0.0.1:8888, model id Hy4.1-flash
 ./stop.sh
 ```
 
 - Loading takes about three minutes.
 - Settings live in `scripts/config.sh`. Override them in `scripts/local.sh`.
-- Reads PNG pictures, four a request. `VISION=0 ./start.sh` turns that off.
+- Reads PNG, JPEG and WebP pictures, four a request. `VISION=0 ./start.sh` turns that off.
 - `CONTEXT=262144 ./start.sh` leaves more memory for other apps.
 
 ## Model
@@ -63,7 +64,8 @@ The MMLU gap is probably real: the 3-bit experts cost a little knowledge. The ot
 
 ## Known limits
 
-- JPEG and WebP pictures need libjpeg-turbo and libwebp, which this recipe does not install. No video.
+- No video.
+- JPEG needs libjpeg-turbo 3.1.4.1 exactly; Homebrew's is newer and TensorFold refuses it. `prepare.sh` keeps its own copy.
 - Small print can be "corrected": it read "soup nozzle" as "soup noodle". The image maths checks out against Tencent's.
 - With thinking off, TensorFold still tells the model to think hard, and replies fall apart. The fix is
   [TensorFold #11640](https://github.com/ashhart/TensorFold/pull/11640). Thinking on, the default, works.

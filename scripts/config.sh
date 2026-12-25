@@ -19,13 +19,14 @@ API_KEY="${API_KEY:-}"
 CONTEXT="${CONTEXT:-1048576}"
 DRAFTER="${DRAFTER:-1}"                        # 1: the model's own DFly drafter
 DRAFT_BITS="${DRAFT_BITS:-8}"                  # the drafter's weights: 8 (fastest), 4 or 16
-VISION="${VISION:-1}"                          # 1: read pictures (PNG; JPEG and WebP need extra libraries)
+VISION="${VISION:-1}"                          # 1: read pictures; WebP also needs `brew install webp`
 MIN_FREE_GIB="${MIN_FREE_GIB:-95}"             # start.sh refuses a Mac with less memory to spare than this
 
 # --- state ---------------------------------------------------------------------------------------------------------
 RUN_DIR="${RUN_DIR:-$HOME/.hy41flash}"
 PID_FILE="$RUN_DIR/server.pid"
 LOG_FILE="$RUN_DIR/server.log"
+JPEG_LIB="$RUN_DIR/lib/libturbojpeg.0.dylib"   # TensorFold reads JPEGs with libjpeg-turbo 3.1.4.1 and no other release
 
 [[ -f "$(dirname "${BASH_SOURCE[0]}")/local.sh" ]] && source "$(dirname "${BASH_SOURCE[0]}")/local.sh"
 

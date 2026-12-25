@@ -21,6 +21,7 @@ args=(serve "$MODEL_DIR" --host "$HOST" --port "$PORT" --context "$CONTEXT" --na
 [[ -z "$API_KEY" ]] || export TENSORFOLD_API_KEY="$API_KEY"
 
 export TF_HY4_DRAFT_BITS="$DRAFT_BITS"
+[[ ! -f "$JPEG_LIB" ]] || export TENSORFOLD_LIBTURBOJPEG="$JPEG_LIB"
 
 mkdir -p "$RUN_DIR"
 nohup "$SERVER" "${args[@]}" > "$LOG_FILE" 2>&1 &

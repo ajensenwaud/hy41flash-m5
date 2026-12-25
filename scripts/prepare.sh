@@ -14,3 +14,19 @@ cd "$TF_DIR"
 log "compiling $(git rev-parse --short HEAD) (a first build takes a while)"
 zig build native -Dversion=1.0.0
 log "built $SERVER: ./start.sh"
+
+# the JPEG library, taken out of its official package without installing it
+if [[ ! -f "$JPEG_LIB" ]]; then
+  log "fetching libjpeg-turbo 3.1.4.1"
+  tmp=$(mktemp -d)
+  trap 'hdiutil detach -quiet "$tmp/disk" 2>/dev/null || true; rm -rf "$tmp"' EXIT
+  curl -fsSL -o "$tmp/jpeg.dmg" https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.1.4.1/libjpeg-turbo-3.1.4.1.dmg
+  echo "2aac4c51ce70aed6826f837f9a24d4a7855e9ef03ca125b9beaee1ac858f409c  $tmp/jpeg.dmg" | shasum -a 256 -c - >/dev/null || die "the libjpeg-turbo download is not the published file"
+  hdiutil attach -quiet -nobrowse -readonly -mountpoint "$tmp/disk" "$tmp/jpeg.dmg"
+  pkgutil --expand-full "$tmp/disk/"*.pkg "$tmp/pkg"
+  lib=$(find "$tmp/pkg" -name 'libturbojpeg.0*.dylib' -type f | head -1)
+  [[ -n "$lib" ]] || die "no libturbojpeg in the libjpeg-turbo package"
+  mkdir -p "$(dirname "$JPEG_LIB")"
+  cp "$lib" "$JPEG_LIB"
+  log "JPEG library ready: $JPEG_LIB"
+fi
