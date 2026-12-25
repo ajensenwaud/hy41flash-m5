@@ -1,0 +1,3107 @@
+[
+ {
+  "name": "expert0.gate",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.126211,
+  "snr_db": 14.306115146412042,
+  "reported_snr_db": 14.306115151845852,
+  "bytes": 743424
+ },
+ {
+  "name": "expert0.up",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.132313708,
+  "snr_db": 14.305852806853512,
+  "reported_snr_db": 14.305852808741788,
+  "bytes": 743424
+ },
+ {
+  "name": "expert0.down",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.131193917,
+  "snr_db": 14.316335018371863,
+  "reported_snr_db": 14.316335023325697,
+  "bytes": 743424
+ },
+ {
+  "name": "expert171.gate",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.129755082999999,
+  "snr_db": 14.306364010654837,
+  "reported_snr_db": 14.306364013258943,
+  "bytes": 743424
+ },
+ {
+  "name": "expert171.up",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.1305731249999997,
+  "snr_db": 14.303024690435118,
+  "reported_snr_db": 14.303024685506196,
+  "bytes": 743424
+ },
+ {
+  "name": "expert171.down",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.144393417,
+  "snr_db": 14.277193240037446,
+  "reported_snr_db": 14.27719324442426,
+  "bytes": 743424
+ },
+ {
+  "name": "expert342.gate",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.1454267499999986,
+  "snr_db": 14.276816713490783,
+  "reported_snr_db": 14.276816712892517,
+  "bytes": 743424
+ },
+ {
+  "name": "expert342.up",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.1499756249999997,
+  "snr_db": 14.312801727571248,
+  "reported_snr_db": 14.312801725796813,
+  "bytes": 743424
+ },
+ {
+  "name": "expert342.down",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.1418283339999995,
+  "snr_db": 14.348981206914683,
+  "reported_snr_db": 14.348981208438424,
+  "bytes": 743424
+ },
+ {
+  "name": "expert511.gate",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.1340809159999985,
+  "snr_db": 14.306501247932788,
+  "reported_snr_db": 14.306501248149278,
+  "bytes": 743424
+ },
+ {
+  "name": "expert511.up",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.130246458000002,
+  "snr_db": 14.285981586452777,
+  "reported_snr_db": 14.2859815853165,
+  "bytes": 743424
+ },
+ {
+  "name": "expert511.down",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.1304708750000003,
+  "snr_db": 14.311931229304404,
+  "reported_snr_db": 14.311931229687321,
+  "bytes": 743424
+ },
+ {
+  "name": "expert0.gate",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.07049504200000101,
+  "snr_db": 14.000119823432193,
+  "reported_snr_db": 14.000119819913724,
+  "bytes": 743424
+ },
+ {
+  "name": "expert0.up",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.0708445839999996,
+  "snr_db": 13.998676372824452,
+  "reported_snr_db": 13.998676373459615,
+  "bytes": 743424
+ },
+ {
+  "name": "expert0.down",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.07065470800000284,
+  "snr_db": 13.955916646525594,
+  "reported_snr_db": 13.955916644611559,
+  "bytes": 743424
+ },
+ {
+  "name": "expert171.gate",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.07093241699999808,
+  "snr_db": 13.995523024358246,
+  "reported_snr_db": 13.995523020165479,
+  "bytes": 743424
+ },
+ {
+  "name": "expert171.up",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.07023512499999995,
+  "snr_db": 13.998231781370645,
+  "reported_snr_db": 13.998231779978045,
+  "bytes": 743424
+ },
+ {
+  "name": "expert171.down",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.07115016699999899,
+  "snr_db": 13.966662931054278,
+  "reported_snr_db": 13.966662934838771,
+  "bytes": 743424
+ },
+ {
+  "name": "expert342.gate",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.07045175000000015,
+  "snr_db": 14.005237409027426,
+  "reported_snr_db": 14.005237407647158,
+  "bytes": 743424
+ },
+ {
+  "name": "expert342.up",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.07095208299999811,
+  "snr_db": 13.998259249121425,
+  "reported_snr_db": 13.998259248393358,
+  "bytes": 743424
+ },
+ {
+  "name": "expert342.down",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.0700766669999986,
+  "snr_db": 13.998440342172056,
+  "reported_snr_db": 13.998440342374499,
+  "bytes": 743424
+ },
+ {
+  "name": "expert511.gate",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.07064745799999983,
+  "snr_db": 13.996238703708396,
+  "reported_snr_db": 13.996238712176336,
+  "bytes": 743424
+ },
+ {
+  "name": "expert511.up",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.07076154199999962,
+  "snr_db": 13.993972072280359,
+  "reported_snr_db": 13.993972068583245,
+  "bytes": 743424
+ },
+ {
+  "name": "expert511.down",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.07101766699999956,
+  "snr_db": 13.975938651142803,
+  "reported_snr_db": 13.975938644309556,
+  "bytes": 743424
+ },
+ {
+  "name": "expert0.gate",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.269171875000005,
+  "snr_db": 17.336145772169132,
+  "reported_snr_db": 17.336145775423986,
+  "bytes": 890880
+ },
+ {
+  "name": "expert0.up",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.2760391670000004,
+  "snr_db": 17.315218426450368,
+  "reported_snr_db": 17.315218430336394,
+  "bytes": 890880
+ },
+ {
+  "name": "expert0.down",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.2688189170000044,
+  "snr_db": 17.30817455692701,
+  "reported_snr_db": 17.308174560617363,
+  "bytes": 890880
+ },
+ {
+  "name": "expert171.gate",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.2687142079999987,
+  "snr_db": 17.333101850396964,
+  "reported_snr_db": 17.33310185280403,
+  "bytes": 890880
+ },
+ {
+  "name": "expert171.up",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.2683133750000053,
+  "snr_db": 17.324307454008768,
+  "reported_snr_db": 17.32430744191473,
+  "bytes": 890880
+ },
+ {
+  "name": "expert171.down",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.2775380839999997,
+  "snr_db": 17.307078618315884,
+  "reported_snr_db": 17.307078624617933,
+  "bytes": 890880
+ },
+ {
+  "name": "expert342.gate",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.2702293339999997,
+  "snr_db": 17.317246445783432,
+  "reported_snr_db": 17.317246441186256,
+  "bytes": 890880
+ },
+ {
+  "name": "expert342.up",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.2695570830000023,
+  "snr_db": 17.332971659050436,
+  "reported_snr_db": 17.332971652533068,
+  "bytes": 890880
+ },
+ {
+  "name": "expert342.down",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.272191417000002,
+  "snr_db": 17.36799945271659,
+  "reported_snr_db": 17.36799944649212,
+  "bytes": 890880
+ },
+ {
+  "name": "expert511.gate",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.2712715830000008,
+  "snr_db": 17.33330330862058,
+  "reported_snr_db": 17.333303301817956,
+  "bytes": 890880
+ },
+ {
+  "name": "expert511.up",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.2736271660000043,
+  "snr_db": 17.314423968759346,
+  "reported_snr_db": 17.31442397292208,
+  "bytes": 890880
+ },
+ {
+  "name": "expert511.down",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.2838240410000026,
+  "snr_db": 17.317823335789466,
+  "reported_snr_db": 17.31782334156242,
+  "bytes": 890880
+ },
+ {
+  "name": "expert0.gate",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.08015141599999964,
+  "snr_db": 17.02437319967277,
+  "reported_snr_db": 17.02437320357539,
+  "bytes": 890880
+ },
+ {
+  "name": "expert0.up",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.08106245800000522,
+  "snr_db": 17.022263834699352,
+  "reported_snr_db": 17.02226384090958,
+  "bytes": 890880
+ },
+ {
+  "name": "expert0.down",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.08024687500000027,
+  "snr_db": 17.018884974348666,
+  "reported_snr_db": 17.018884972449268,
+  "bytes": 890880
+ },
+ {
+  "name": "expert171.gate",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.07987158299999919,
+  "snr_db": 17.016916320986,
+  "reported_snr_db": 17.016916329448716,
+  "bytes": 890880
+ },
+ {
+  "name": "expert171.up",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.0801608339999973,
+  "snr_db": 16.967341128191944,
+  "reported_snr_db": 16.967341130082204,
+  "bytes": 890880
+ },
+ {
+  "name": "expert171.down",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.07971529200000305,
+  "snr_db": 17.010729727935725,
+  "reported_snr_db": 17.010729725547755,
+  "bytes": 890880
+ },
+ {
+  "name": "expert342.gate",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.08046408299999541,
+  "snr_db": 17.004278811186413,
+  "reported_snr_db": 17.004278814573617,
+  "bytes": 890880
+ },
+ {
+  "name": "expert342.up",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.08041395800000117,
+  "snr_db": 17.031452356498423,
+  "reported_snr_db": 17.031452364520945,
+  "bytes": 890880
+ },
+ {
+  "name": "expert342.down",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.08022241599999802,
+  "snr_db": 17.059708700274243,
+  "reported_snr_db": 17.05970870926506,
+  "bytes": 890880
+ },
+ {
+  "name": "expert511.gate",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.0799702089999954,
+  "snr_db": 17.024369852512184,
+  "reported_snr_db": 17.024369846172675,
+  "bytes": 890880
+ },
+ {
+  "name": "expert511.up",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.080176833000003,
+  "snr_db": 16.99074965146388,
+  "reported_snr_db": 16.990749646831823,
+  "bytes": 890880
+ },
+ {
+  "name": "expert511.down",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.08017512499999668,
+  "snr_db": 17.020990241060584,
+  "reported_snr_db": 17.020990246194764,
+  "bytes": 890880
+ },
+ {
+  "name": "expert0.gate",
+  "bits": 3,
+  "codebook": "mcg",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.2434266659999977,
+  "snr_db": 17.242178423817844,
+  "reported_snr_db": 17.24217843176064,
+  "bytes": 890880
+ },
+ {
+  "name": "expert0.up",
+  "bits": 3,
+  "codebook": "mcg",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.24212162500001,
+  "snr_db": 17.257848407391684,
+  "reported_snr_db": 17.25784840885147,
+  "bytes": 890880
+ },
+ {
+  "name": "expert0.down",
+  "bits": 3,
+  "codebook": "mcg",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.2428455000000014,
+  "snr_db": 17.25598885296489,
+  "reported_snr_db": 17.255988855133083,
+  "bytes": 890880
+ },
+ {
+  "name": "expert171.gate",
+  "bits": 3,
+  "codebook": "mcg",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.243831083999993,
+  "snr_db": 17.264286307781802,
+  "reported_snr_db": 17.26428631001668,
+  "bytes": 890880
+ },
+ {
+  "name": "expert171.up",
+  "bits": 3,
+  "codebook": "mcg",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.242066582999996,
+  "snr_db": 17.236776264616655,
+  "reported_snr_db": 17.236776267780606,
+  "bytes": 890880
+ },
+ {
+  "name": "expert171.down",
+  "bits": 3,
+  "codebook": "mcg",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.2478443330000033,
+  "snr_db": 17.261273952017042,
+  "reported_snr_db": 17.26127396040858,
+  "bytes": 890880
+ },
+ {
+  "name": "expert342.gate",
+  "bits": 3,
+  "codebook": "mcg",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.2444351660000024,
+  "snr_db": 17.26721486617912,
+  "reported_snr_db": 17.26721486407038,
+  "bytes": 890880
+ },
+ {
+  "name": "expert342.up",
+  "bits": 3,
+  "codebook": "mcg",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.2449985000000083,
+  "snr_db": 17.2426720840447,
+  "reported_snr_db": 17.24267207914546,
+  "bytes": 890880
+ },
+ {
+  "name": "expert342.down",
+  "bits": 3,
+  "codebook": "mcg",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.2452398749999958,
+  "snr_db": 17.29683521154399,
+  "reported_snr_db": 17.29683521324044,
+  "bytes": 890880
+ },
+ {
+  "name": "expert511.gate",
+  "bits": 3,
+  "codebook": "mcg",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.2492704159999874,
+  "snr_db": 17.262019873688757,
+  "reported_snr_db": 17.262019877222688,
+  "bytes": 890880
+ },
+ {
+  "name": "expert511.up",
+  "bits": 3,
+  "codebook": "mcg",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.2497233329999915,
+  "snr_db": 17.253534329118864,
+  "reported_snr_db": 17.25353433759279,
+  "bytes": 890880
+ },
+ {
+  "name": "expert511.down",
+  "bits": 3,
+  "codebook": "mcg",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.246852708000006,
+  "snr_db": 17.25978273103221,
+  "reported_snr_db": 17.259782733035493,
+  "bytes": 890880
+ },
+ {
+  "name": "expert0.gate",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.267272833000007,
+  "snr_db": 20.20102773942012,
+  "reported_snr_db": 20.201027737844708,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert0.up",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.265371541999997,
+  "snr_db": 20.18818132045876,
+  "reported_snr_db": 20.188181312852404,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert0.down",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.268500208000006,
+  "snr_db": 20.14583790558647,
+  "reported_snr_db": 20.145837912638207,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert171.gate",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.2755394999999936,
+  "snr_db": 20.15947397060719,
+  "reported_snr_db": 20.15947398368967,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert171.up",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.271200042000004,
+  "snr_db": 20.196100879691517,
+  "reported_snr_db": 20.196100882179557,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert171.down",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.276412124999993,
+  "snr_db": 20.153181841498274,
+  "reported_snr_db": 20.153181841093065,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert342.gate",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.26537175,
+  "snr_db": 20.20143142026722,
+  "reported_snr_db": 20.20143141422299,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert342.up",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.2647785829999947,
+  "snr_db": 20.184560788333034,
+  "reported_snr_db": 20.184560786995892,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert342.down",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.2688920830000114,
+  "snr_db": 20.203797302143865,
+  "reported_snr_db": 20.203797314715672,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert511.gate",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.266391083000002,
+  "snr_db": 20.19902755768505,
+  "reported_snr_db": 20.199027552600377,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert511.up",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.262748333999994,
+  "snr_db": 20.193150177483552,
+  "reported_snr_db": 20.19315017922759,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert511.down",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.2643860839999945,
+  "snr_db": 20.194663208833656,
+  "reported_snr_db": 20.194663200823353,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert0.gate",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.13167679200000748,
+  "snr_db": 19.916685540384126,
+  "reported_snr_db": 19.91668554841556,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert0.up",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.13224079100000097,
+  "snr_db": 19.909463723572586,
+  "reported_snr_db": 19.90946371217308,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert0.down",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.13234941700000036,
+  "snr_db": 19.896634949370988,
+  "reported_snr_db": 19.896634936921906,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert171.gate",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.13217287499999486,
+  "snr_db": 19.88457603993138,
+  "reported_snr_db": 19.884576046419028,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert171.up",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.1321042499999976,
+  "snr_db": 19.887997077239845,
+  "reported_snr_db": 19.887997073919628,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert171.down",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.13236979100000212,
+  "snr_db": 19.87522563958994,
+  "reported_snr_db": 19.87522563951093,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert342.gate",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.1316648330000021,
+  "snr_db": 19.896191958939497,
+  "reported_snr_db": 19.896191959944492,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert342.up",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.1318317909999962,
+  "snr_db": 19.888489649335863,
+  "reported_snr_db": 19.88848964440981,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert342.down",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.13164550000000474,
+  "snr_db": 19.944896626105287,
+  "reported_snr_db": 19.944896633862147,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert511.gate",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.1322257080000071,
+  "snr_db": 19.885476831559977,
+  "reported_snr_db": 19.885476844785565,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert511.up",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.13194608299998833,
+  "snr_db": 19.91526187920269,
+  "reported_snr_db": 19.91526188322801,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert511.down",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.1331847500000123,
+  "snr_db": 19.914657890078967,
+  "reported_snr_db": 19.914657894378838,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert0.gate",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.4951860000000039,
+  "snr_db": 23.213355067271692,
+  "reported_snr_db": 23.21335506226495,
+  "bytes": 1185792
+ },
+ {
+  "name": "expert0.up",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.4925991669999945,
+  "snr_db": 23.200554364811165,
+  "reported_snr_db": 23.200554369626634,
+  "bytes": 1185792
+ },
+ {
+  "name": "expert0.down",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.4937405419999976,
+  "snr_db": 23.190300199070556,
+  "reported_snr_db": 23.19030020803899,
+  "bytes": 1185792
+ },
+ {
+  "name": "expert171.gate",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.4895564589999992,
+  "snr_db": 23.177439741155613,
+  "reported_snr_db": 23.17743973089606,
+  "bytes": 1185792
+ },
+ {
+  "name": "expert171.up",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.49533308300000556,
+  "snr_db": 23.17889185897084,
+  "reported_snr_db": 23.178891874630004,
+  "bytes": 1185792
+ },
+ {
+  "name": "expert171.down",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.4964247080000064,
+  "snr_db": 23.190071228328325,
+  "reported_snr_db": 23.19007122820747,
+  "bytes": 1185792
+ },
+ {
+  "name": "expert342.gate",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.49463679199999433,
+  "snr_db": 23.218170075844252,
+  "reported_snr_db": 23.218170059882915,
+  "bytes": 1185792
+ },
+ {
+  "name": "expert342.up",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.49093499999999324,
+  "snr_db": 23.209806451800354,
+  "reported_snr_db": 23.209806449918318,
+  "bytes": 1185792
+ },
+ {
+  "name": "expert342.down",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.49219262500000127,
+  "snr_db": 23.160023441616246,
+  "reported_snr_db": 23.160023439621696,
+  "bytes": 1185792
+ },
+ {
+  "name": "expert511.gate",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.4931488750000028,
+  "snr_db": 23.209203802989506,
+  "reported_snr_db": 23.209203808508725,
+  "bytes": 1185792
+ },
+ {
+  "name": "expert511.up",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.4901664160000081,
+  "snr_db": 23.193235538236614,
+  "reported_snr_db": 23.193235539186045,
+  "bytes": 1185792
+ },
+ {
+  "name": "expert511.down",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.49366374999999607,
+  "snr_db": 23.209285451760856,
+  "reported_snr_db": 23.209285440665845,
+  "bytes": 1185792
+ },
+ {
+  "name": "expert0.gate",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.877269250000012,
+  "snr_db": 14.059183925480973,
+  "reported_snr_db": 14.05918392614871,
+  "bytes": 743424
+ },
+ {
+  "name": "expert0.up",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.8979147919999946,
+  "snr_db": 14.124114083168102,
+  "reported_snr_db": 14.124114084552195,
+  "bytes": 743424
+ },
+ {
+  "name": "expert0.down",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.9032169580000016,
+  "snr_db": 14.1371713245865,
+  "reported_snr_db": 14.137171326262965,
+  "bytes": 743424
+ },
+ {
+  "name": "expert171.gate",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.8831157500000018,
+  "snr_db": 14.12661781849917,
+  "reported_snr_db": 14.126617817760042,
+  "bytes": 743424
+ },
+ {
+  "name": "expert171.up",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.902494458999996,
+  "snr_db": 14.124441209853437,
+  "reported_snr_db": 14.124441199042861,
+  "bytes": 743424
+ },
+ {
+  "name": "expert171.down",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.918532541000019,
+  "snr_db": 14.110183569302324,
+  "reported_snr_db": 14.110183570013895,
+  "bytes": 743424
+ },
+ {
+  "name": "expert342.gate",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.9062401250000107,
+  "snr_db": 14.09920239929734,
+  "reported_snr_db": 14.099202393401654,
+  "bytes": 743424
+ },
+ {
+  "name": "expert342.up",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.8931753330000163,
+  "snr_db": 14.057186653723504,
+  "reported_snr_db": 14.057186654986445,
+  "bytes": 743424
+ },
+ {
+  "name": "expert342.down",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.888178584000002,
+  "snr_db": 14.346484611768828,
+  "reported_snr_db": 14.346484614521513,
+  "bytes": 743424
+ },
+ {
+  "name": "expert511.gate",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.867147167000013,
+  "snr_db": 14.124933581413806,
+  "reported_snr_db": 14.124933585292068,
+  "bytes": 743424
+ },
+ {
+  "name": "expert511.up",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.8776394580000044,
+  "snr_db": 14.12531869982751,
+  "reported_snr_db": 14.125318699941205,
+  "bytes": 743424
+ },
+ {
+  "name": "expert511.down",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.8665197909999733,
+  "snr_db": 14.1473788700805,
+  "reported_snr_db": 14.14737886419113,
+  "bytes": 743424
+ },
+ {
+  "name": "expert0.gate",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.10056233400001702,
+  "snr_db": 13.820722712364518,
+  "reported_snr_db": 13.82072271045624,
+  "bytes": 743424
+ },
+ {
+  "name": "expert0.up",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.10078237499999432,
+  "snr_db": 13.821573980905292,
+  "reported_snr_db": 13.82157398737148,
+  "bytes": 743424
+ },
+ {
+  "name": "expert0.down",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.1002871660000153,
+  "snr_db": 13.815526361189933,
+  "reported_snr_db": 13.81552636329914,
+  "bytes": 743424
+ },
+ {
+  "name": "expert171.gate",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.10123287499999378,
+  "snr_db": 13.812910628712064,
+  "reported_snr_db": 13.812910626238464,
+  "bytes": 743424
+ },
+ {
+  "name": "expert171.up",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.10102391699999203,
+  "snr_db": 13.818466604847835,
+  "reported_snr_db": 13.818466607449007,
+  "bytes": 743424
+ },
+ {
+  "name": "expert171.down",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.1014795829999855,
+  "snr_db": 13.840621937903048,
+  "reported_snr_db": 13.840621939519966,
+  "bytes": 743424
+ },
+ {
+  "name": "expert342.gate",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.1015820829999825,
+  "snr_db": 13.826499667367475,
+  "reported_snr_db": 13.826499663764704,
+  "bytes": 743424
+ },
+ {
+  "name": "expert342.up",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.1014478750000194,
+  "snr_db": 13.81855045762294,
+  "reported_snr_db": 13.81855045480921,
+  "bytes": 743424
+ },
+ {
+  "name": "expert342.down",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.10073258299999566,
+  "snr_db": 14.023439906238181,
+  "reported_snr_db": 14.023439908045923,
+  "bytes": 743424
+ },
+ {
+  "name": "expert511.gate",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.10123941599999853,
+  "snr_db": 13.818330468974612,
+  "reported_snr_db": 13.818330468635882,
+  "bytes": 743424
+ },
+ {
+  "name": "expert511.up",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.10093112500001666,
+  "snr_db": 13.81383723617255,
+  "reported_snr_db": 13.813837235888043,
+  "bytes": 743424
+ },
+ {
+  "name": "expert511.down",
+  "bits": 2.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.10114849999999365,
+  "snr_db": 13.804052450361255,
+  "reported_snr_db": 13.804052448862274,
+  "bytes": 743424
+ },
+ {
+  "name": "expert0.gate",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.8047535420000145,
+  "snr_db": 17.148448382183354,
+  "reported_snr_db": 17.14844838272181,
+  "bytes": 890880
+ },
+ {
+  "name": "expert0.up",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.81182716699999,
+  "snr_db": 17.147881099937276,
+  "reported_snr_db": 17.14788110473024,
+  "bytes": 890880
+ },
+ {
+  "name": "expert0.down",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.8126180420000253,
+  "snr_db": 17.126569760758233,
+  "reported_snr_db": 17.12656976454721,
+  "bytes": 890880
+ },
+ {
+  "name": "expert171.gate",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.808737165999986,
+  "snr_db": 17.08146143888601,
+  "reported_snr_db": 17.081461436725935,
+  "bytes": 890880
+ },
+ {
+  "name": "expert171.up",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.8068247919999862,
+  "snr_db": 17.14552634603065,
+  "reported_snr_db": 17.1455263437258,
+  "bytes": 890880
+ },
+ {
+  "name": "expert171.down",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.8092972090000217,
+  "snr_db": 17.147646027201034,
+  "reported_snr_db": 17.14764603442604,
+  "bytes": 890880
+ },
+ {
+  "name": "expert342.gate",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.806169374999996,
+  "snr_db": 17.152956841192083,
+  "reported_snr_db": 17.152956838685874,
+  "bytes": 890880
+ },
+ {
+  "name": "expert342.up",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.803985958999988,
+  "snr_db": 17.13042571131884,
+  "reported_snr_db": 17.130425706833368,
+  "bytes": 890880
+ },
+ {
+  "name": "expert342.down",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.8058084170000086,
+  "snr_db": 17.374588256712265,
+  "reported_snr_db": 17.374588253868556,
+  "bytes": 890880
+ },
+ {
+  "name": "expert511.gate",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.8037410000000023,
+  "snr_db": 17.143138628491286,
+  "reported_snr_db": 17.143138633340016,
+  "bytes": 890880
+ },
+ {
+  "name": "expert511.up",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.8037653750000118,
+  "snr_db": 17.13087708420647,
+  "reported_snr_db": 17.130877097730814,
+  "bytes": 890880
+ },
+ {
+  "name": "expert511.down",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.804643833,
+  "snr_db": 17.160829611825243,
+  "reported_snr_db": 17.1608296189881,
+  "bytes": 890880
+ },
+ {
+  "name": "expert0.gate",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.10894450000000688,
+  "snr_db": 16.838790649818737,
+  "reported_snr_db": 16.838790657509215,
+  "bytes": 890880
+ },
+ {
+  "name": "expert0.up",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.10887866600000962,
+  "snr_db": 16.834780929737594,
+  "reported_snr_db": 16.8347809271646,
+  "bytes": 890880
+ },
+ {
+  "name": "expert0.down",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.10883604099998934,
+  "snr_db": 16.813340604301306,
+  "reported_snr_db": 16.813340604230685,
+  "bytes": 890880
+ },
+ {
+  "name": "expert171.gate",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.10911112499999831,
+  "snr_db": 16.79225476668656,
+  "reported_snr_db": 16.79225476012158,
+  "bytes": 890880
+ },
+ {
+  "name": "expert171.up",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.10904204199999867,
+  "snr_db": 16.83404880083614,
+  "reported_snr_db": 16.834048803804563,
+  "bytes": 890880
+ },
+ {
+  "name": "expert171.down",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.10893641699999534,
+  "snr_db": 16.85615356865755,
+  "reported_snr_db": 16.856153569002462,
+  "bytes": 890880
+ },
+ {
+  "name": "expert342.gate",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.10899879199999418,
+  "snr_db": 16.836394550452866,
+  "reported_snr_db": 16.836394561766145,
+  "bytes": 890880
+ },
+ {
+  "name": "expert342.up",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.10948050000001786,
+  "snr_db": 16.843210695851074,
+  "reported_snr_db": 16.84321069113782,
+  "bytes": 890880
+ },
+ {
+  "name": "expert342.down",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.10854941700000609,
+  "snr_db": 17.054301887082765,
+  "reported_snr_db": 17.05430188492906,
+  "bytes": 890880
+ },
+ {
+  "name": "expert511.gate",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.10906679099997518,
+  "snr_db": 16.83345186268935,
+  "reported_snr_db": 16.83345185258573,
+  "bytes": 890880
+ },
+ {
+  "name": "expert511.up",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.10897279099998514,
+  "snr_db": 16.840005759310174,
+  "reported_snr_db": 16.840005761117666,
+  "bytes": 890880
+ },
+ {
+  "name": "expert511.down",
+  "bits": 3,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.10900804199999925,
+  "snr_db": 16.852181183303287,
+  "reported_snr_db": 16.852181183940395,
+  "bytes": 890880
+ },
+ {
+  "name": "expert0.gate",
+  "bits": 3,
+  "codebook": "mcg",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.6959465420000015,
+  "snr_db": 16.997704143292943,
+  "reported_snr_db": 16.997704132011005,
+  "bytes": 890880
+ },
+ {
+  "name": "expert0.up",
+  "bits": 3,
+  "codebook": "mcg",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.6962027909999904,
+  "snr_db": 17.063423631830055,
+  "reported_snr_db": 17.063423636855546,
+  "bytes": 890880
+ },
+ {
+  "name": "expert0.down",
+  "bits": 3,
+  "codebook": "mcg",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.696767792000003,
+  "snr_db": 17.07979639356965,
+  "reported_snr_db": 17.079796397709273,
+  "bytes": 890880
+ },
+ {
+  "name": "expert171.gate",
+  "bits": 3,
+  "codebook": "mcg",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.6950135410000087,
+  "snr_db": 17.063833043681186,
+  "reported_snr_db": 17.06383304852094,
+  "bytes": 890880
+ },
+ {
+  "name": "expert171.up",
+  "bits": 3,
+  "codebook": "mcg",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.694991625,
+  "snr_db": 16.967757369358964,
+  "reported_snr_db": 16.967757365059416,
+  "bytes": 890880
+ },
+ {
+  "name": "expert171.down",
+  "bits": 3,
+  "codebook": "mcg",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.6922983329999965,
+  "snr_db": 17.099928208117333,
+  "reported_snr_db": 17.09992820895295,
+  "bytes": 890880
+ },
+ {
+  "name": "expert342.gate",
+  "bits": 3,
+  "codebook": "mcg",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.6952590420000035,
+  "snr_db": 17.076434118104686,
+  "reported_snr_db": 17.076434112435823,
+  "bytes": 890880
+ },
+ {
+  "name": "expert342.up",
+  "bits": 3,
+  "codebook": "mcg",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.69466912499999,
+  "snr_db": 17.069343219636536,
+  "reported_snr_db": 17.069343222319965,
+  "bytes": 890880
+ },
+ {
+  "name": "expert342.down",
+  "bits": 3,
+  "codebook": "mcg",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.6918299169999784,
+  "snr_db": 17.293306847158185,
+  "reported_snr_db": 17.293306852574094,
+  "bytes": 890880
+ },
+ {
+  "name": "expert511.gate",
+  "bits": 3,
+  "codebook": "mcg",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.6934668330000022,
+  "snr_db": 17.076567048137775,
+  "reported_snr_db": 17.076567040725354,
+  "bytes": 890880
+ },
+ {
+  "name": "expert511.up",
+  "bits": 3,
+  "codebook": "mcg",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.7068146249999927,
+  "snr_db": 17.077163513636513,
+  "reported_snr_db": 17.077163512844674,
+  "bytes": 890880
+ },
+ {
+  "name": "expert511.down",
+  "bits": 3,
+  "codebook": "mcg",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.709210667000008,
+  "snr_db": 17.070306317764953,
+  "reported_snr_db": 17.070306311512194,
+  "bytes": 890880
+ },
+ {
+  "name": "expert0.gate",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.792570791000003,
+  "snr_db": 20.019574250952576,
+  "reported_snr_db": 20.019574250331846,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert0.up",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.794747790999992,
+  "snr_db": 20.00878402107139,
+  "reported_snr_db": 20.0087840268128,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert0.down",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.795751542000005,
+  "snr_db": 19.967926365202292,
+  "reported_snr_db": 19.967926370283436,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert171.gate",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.795319458000023,
+  "snr_db": 19.966155913436566,
+  "reported_snr_db": 19.966155914989926,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert171.up",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.8028037089999884,
+  "snr_db": 20.002579778765046,
+  "reported_snr_db": 20.002579778952224,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert171.down",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.8049257909999596,
+  "snr_db": 19.991180311354203,
+  "reported_snr_db": 19.9911803046785,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert342.gate",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.8068045829999733,
+  "snr_db": 20.019591392841598,
+  "reported_snr_db": 20.01959140241688,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert342.up",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.805790666000007,
+  "snr_db": 20.018373622668094,
+  "reported_snr_db": 20.018373622893883,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert342.down",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.804838458000006,
+  "snr_db": 20.209921083826533,
+  "reported_snr_db": 20.20992110233494,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert511.gate",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.80597883300004,
+  "snr_db": 20.008973100064914,
+  "reported_snr_db": 20.008973111508116,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert511.up",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.8049193329999866,
+  "snr_db": 20.007524963694934,
+  "reported_snr_db": 20.00752496521601,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert511.down",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 2.80497387500003,
+  "snr_db": 20.019042864611304,
+  "reported_snr_db": 20.019042849796328,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert0.gate",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.18532370799999853,
+  "snr_db": 19.73546528575348,
+  "reported_snr_db": 19.735465283288384,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert0.up",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.18445691699997724,
+  "snr_db": 19.729078280176868,
+  "reported_snr_db": 19.72907828370723,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert0.down",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.18464070800001764,
+  "snr_db": 19.707643962997757,
+  "reported_snr_db": 19.70764395867644,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert171.gate",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.1840342500000247,
+  "snr_db": 19.70409533283852,
+  "reported_snr_db": 19.704095338444866,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert171.up",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.18437970799999448,
+  "snr_db": 19.70807011780029,
+  "reported_snr_db": 19.70807011897955,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert171.down",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.18549812499998097,
+  "snr_db": 19.724725357200015,
+  "reported_snr_db": 19.72472535199464,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert342.gate",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.18473341599997184,
+  "snr_db": 19.708103460311573,
+  "reported_snr_db": 19.70810345803678,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert342.up",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.1846955409999964,
+  "snr_db": 19.70237842931183,
+  "reported_snr_db": 19.702378416356293,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert342.down",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.18463991599998053,
+  "snr_db": 19.944293588081948,
+  "reported_snr_db": 19.944293582994046,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert511.gate",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.18500329199997623,
+  "snr_db": 19.7062484515452,
+  "reported_snr_db": 19.706248440078323,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert511.up",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.18604575000000523,
+  "snr_db": 19.72706858795222,
+  "reported_snr_db": 19.727068596392147,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert511.down",
+  "bits": 3.5,
+  "codebook": "mul1",
+  "fast": true,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.18532958399998734,
+  "snr_db": 19.74065670680339,
+  "reported_snr_db": 19.740656691596975,
+  "bytes": 1038336
+ },
+ {
+  "name": "expert0.gate",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.6492924579999908,
+  "snr_db": 23.02544834821552,
+  "reported_snr_db": 23.02544833244253,
+  "bytes": 1185792
+ },
+ {
+  "name": "expert0.up",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.6500631659999954,
+  "snr_db": 23.007103639119805,
+  "reported_snr_db": 23.00710363237581,
+  "bytes": 1185792
+ },
+ {
+  "name": "expert0.down",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.651893666000035,
+  "snr_db": 23.013209718029138,
+  "reported_snr_db": 23.01320972053462,
+  "bytes": 1185792
+ },
+ {
+  "name": "expert171.gate",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.6502312080000365,
+  "snr_db": 22.999308222371813,
+  "reported_snr_db": 22.999308222474205,
+  "bytes": 1185792
+ },
+ {
+  "name": "expert171.up",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.6512986669999918,
+  "snr_db": 22.99210435371701,
+  "reported_snr_db": 22.992104356078933,
+  "bytes": 1185792
+ },
+ {
+  "name": "expert171.down",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.6493236249999654,
+  "snr_db": 23.024991073567463,
+  "reported_snr_db": 23.024991084311118,
+  "bytes": 1185792
+ },
+ {
+  "name": "expert342.gate",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.6489274170000385,
+  "snr_db": 23.03203315003186,
+  "reported_snr_db": 23.03203313497189,
+  "bytes": 1185792
+ },
+ {
+  "name": "expert342.up",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.649621207999985,
+  "snr_db": 23.024905714732107,
+  "reported_snr_db": 23.024905708951135,
+  "bytes": 1185792
+ },
+ {
+  "name": "expert342.down",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.6486869999999954,
+  "snr_db": 23.175723830008913,
+  "reported_snr_db": 23.17572381817442,
+  "bytes": 1185792
+ },
+ {
+  "name": "expert511.gate",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.6482297499999845,
+  "snr_db": 23.02063293971139,
+  "reported_snr_db": 23.020632938254515,
+  "bytes": 1185792
+ },
+ {
+  "name": "expert511.up",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.6489574999999945,
+  "snr_db": 23.01833597723657,
+  "reported_snr_db": 23.01833599329455,
+  "bytes": 1185792
+ },
+ {
+  "name": "expert511.down",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "synthetic",
+  "shape": [
+   1536,
+   1536
+  ],
+  "seconds": 0.651254042000005,
+  "snr_db": 23.03193946441832,
+  "reported_snr_db": 23.031939470186384,
+  "bytes": 1185792
+ },
+ {
+  "name": "shared_experts.gate_proj",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   3072
+  ],
+  "seconds": 0.9368701249999845,
+  "snr_db": 23.1837993038437,
+  "reported_snr_db": 23.18379931669662,
+  "bytes": 2368512
+ },
+ {
+  "name": "shared_experts.gate_proj",
+  "bits": 5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   3072
+  ],
+  "seconds": 0.7979294170000344,
+  "snr_db": 28.998286196229465,
+  "reported_snr_db": 28.998286218392472,
+  "bytes": 2958336
+ },
+ {
+  "name": "shared_experts.gate_proj",
+  "bits": 6,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   3072
+  ],
+  "seconds": 0.7756540000000314,
+  "snr_db": 34.83489213569865,
+  "reported_snr_db": 34.83489213043816,
+  "bytes": 3548160
+ },
+ {
+  "name": "shared_experts.up_proj",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   3072
+  ],
+  "seconds": 0.9423161249999907,
+  "snr_db": 23.18555680185007,
+  "reported_snr_db": 23.18555680207845,
+  "bytes": 2368512
+ },
+ {
+  "name": "shared_experts.up_proj",
+  "bits": 5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   3072
+  ],
+  "seconds": 0.7856744169999956,
+  "snr_db": 28.980674472949314,
+  "reported_snr_db": 28.980674463181767,
+  "bytes": 2958336
+ },
+ {
+  "name": "shared_experts.up_proj",
+  "bits": 6,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   3072
+  ],
+  "seconds": 0.7790910420000046,
+  "snr_db": 34.81122688716756,
+  "reported_snr_db": 34.81122688140143,
+  "bytes": 3548160
+ },
+ {
+  "name": "shared_experts.down_proj",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   3072,
+   1536
+  ],
+  "seconds": 0.9546157089999951,
+  "snr_db": 23.180661428953513,
+  "reported_snr_db": 23.18066142608587,
+  "bytes": 2368512
+ },
+ {
+  "name": "shared_experts.down_proj",
+  "bits": 5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   3072,
+   1536
+  ],
+  "seconds": 0.7973885830000427,
+  "snr_db": 29.045088448733516,
+  "reported_snr_db": 29.04508844023465,
+  "bytes": 2958336
+ },
+ {
+  "name": "shared_experts.down_proj",
+  "bits": 6,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   3072,
+   1536
+  ],
+  "seconds": 0.7716171250000343,
+  "snr_db": 34.84691661514399,
+  "reported_snr_db": 34.84691662401232,
+  "bytes": 3548160
+ },
+ {
+  "name": "routed_expert_down_proj",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   3072
+  ],
+  "seconds": 0.9432297079999898,
+  "snr_db": 23.208212901946432,
+  "reported_snr_db": 23.20821289600965,
+  "bytes": 2368512
+ },
+ {
+  "name": "routed_expert_down_proj",
+  "bits": 5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   3072
+  ],
+  "seconds": 0.7877444580000201,
+  "snr_db": 28.989283516802303,
+  "reported_snr_db": 28.98928350334063,
+  "bytes": 2958336
+ },
+ {
+  "name": "routed_expert_down_proj",
+  "bits": 6,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   1536,
+   3072
+  ],
+  "seconds": 0.7737884160000021,
+  "snr_db": 34.79508543289291,
+  "reported_snr_db": 34.79508542365362,
+  "bytes": 3548160
+ },
+ {
+  "name": "routed_expert_up_proj",
+  "bits": 4,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   3072,
+   1536
+  ],
+  "seconds": 0.9505212909999727,
+  "snr_db": 23.17982661208657,
+  "reported_snr_db": 23.17982661620611,
+  "bytes": 2368512
+ },
+ {
+  "name": "routed_expert_up_proj",
+  "bits": 5,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   3072,
+   1536
+  ],
+  "seconds": 0.7737279579999949,
+  "snr_db": 29.01192666736634,
+  "reported_snr_db": 29.01192665907089,
+  "bytes": 2958336
+ },
+ {
+  "name": "routed_expert_up_proj",
+  "bits": 6,
+  "codebook": "mul1",
+  "fast": false,
+  "calibration": "none",
+  "shape": [
+   3072,
+   1536
+  ],
+  "seconds": 0.7793009590000111,
+  "snr_db": 34.7848631743434,
+  "reported_snr_db": 34.78486318606165,
+  "bytes": 3548160
+ }
+]
