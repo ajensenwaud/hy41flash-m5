@@ -44,20 +44,19 @@ scripts/fetch_pack.sh     # the model from Hugging Face (pinned, 112 GB), every 
 
 ## Speed
 
-Greedy, one conversation, thinking off, at the end of each fill.
+Greedy, one conversation, thinking off, at the end of each fill, with the server set to 1M (`tools/speed.py`).
 
-| Context | Writing code | Short answer | Prose | Reading the stretch up to there |
-|---|---|---|---|---|
-| 32K | 68 tok/s | 51 tok/s | 35 tok/s | 757 tok/s |
-| 128K | 70 | 42 | 30 | 731 |
-| 256K | 65 | 44 | 31 | 717 |
-| 512K | 58 | 43 | 34 | 598 |
-| 1M | 62 | 47 | 34 | 581 |
+| Context | Writing code | Short answer | Prose | Drafter off | Reading the stretch up to there |
+|---|---|---|---|---|---|
+| 32K | 61 tok/s | 41 tok/s | 31 tok/s | 27 tok/s | 546 tok/s |
+| 128K | 60 tok/s | 41 tok/s | 35 tok/s | 27 tok/s | 600 tok/s |
+| 256K | 58 tok/s | 43 tok/s | 36 tok/s | 28 tok/s | 596 tok/s |
+| 512K | 58 tok/s | 44 tok/s | 32 tok/s | 28 tok/s | 590 tok/s |
+| 1M | 62 tok/s | 46 tok/s | 38 tok/s | 29 tok/s | 577 tok/s |
 
 - The same prompt gives the same answer, read fresh or reused, with the drafter or without.
 - Speeds move with the text: the drafter guesses code well and prose badly.
-- Without the drafter it writes about 35 tok/s on short prompts.
-- The Mac slows by about 18 % under sustained load, then recovers.
+- Measured after a night of non-stop use. The Mac slows under sustained load, then recovers.
 
 ## Quality
 

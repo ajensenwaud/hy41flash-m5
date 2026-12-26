@@ -1,0 +1,20 @@
+32000 read 31952 new tokens in 58.5 s = 546 tok/s, found it: True
+32000 code: drafter 61.2, without 27.2 tok/s, same words True
+32000 short: drafter 40.7, without 27.6 tok/s, same words True
+32000 prose: drafter 31.0, without 27.3 tok/s, same words True
+128000 read 96022 new tokens in 160.0 s = 600 tok/s, found it: True
+128000 code: drafter 59.6, without 27.2 tok/s, same words True
+128000 short: drafter 41.4, without 27.6 tok/s, same words True
+128000 prose: drafter 34.8, without 27.2 tok/s, same words True
+256000 read 128022 new tokens in 214.8 s = 596 tok/s, found it: True
+256000 code: drafter 58.3, without 27.8 tok/s, same words True
+256000 short: drafter 43.3, without 27.9 tok/s, same words True
+256000 prose: drafter 36.0, without 27.6 tok/s, same words True
+512000 read 256022 new tokens in 433.6 s = 590 tok/s, found it: True
+512000 code: drafter 58.3, without 27.8 tok/s, same words True
+512000 short: drafter 43.8, without 27.6 tok/s, same words True
+512000 prose: drafter 32.5, without 27.4 tok/s, same words True
+1000000 read 488022 new tokens in 845.7 s = 577 tok/s, found it: True
+1000000 code: drafter 62.1, without 28.6 tok/s, same words True
+1000000 short: drafter 46.2, without 28.6 tok/s, same words True
+1000000 prose: drafter 38.2, without 28.8 tok/s, same words True
