@@ -5,11 +5,14 @@
 # --- model ---------------------------------------------------------------------------------------------------------
 MODEL_DIR="${MODEL_DIR:-$HOME/Models/Hy4.1-flash-EXL3-3.5-MLX4}"
 SERVED_NAME="${SERVED_NAME:-Hy4.1-flash}"
+PACK_REPO="${PACK_REPO:-ajensenwaud/Hy4.1-flash-EXL3-3.5-MLX4}"
+PACK_REV="${PACK_REV:-3a951c36e3f437bce8065be89d80ae9c3d659770}"
 
 # --- engine --------------------------------------------------------------------------------------------------------
 TF_REPO="${TF_REPO:-https://github.com/ajensenwaud/TensorFold}"
-TF_REF="${TF_REF:-hy41-flash-exl3}"
-TF_DIR="${TF_DIR:-$HOME/Projects/tf-hy41}"     # the source tree and its build (zig-out/)
+TF_REF="${TF_REF:-hy41-flash-exl3}"             # the branch that holds TF_REV
+TF_REV="${TF_REV:-156c08b11b0cdb4ee374daff3feefcc4dbbc321e}"
+TF_DIR="${TF_DIR:-$HOME/.hy41flash/tensorfold}" # the source tree and its build (zig-out/)
 SERVER="$TF_DIR/zig-out/native/bin/tensorfold-native"
 
 # --- serving -------------------------------------------------------------------------------------------------------

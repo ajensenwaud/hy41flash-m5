@@ -6,7 +6,7 @@ source scripts/config.sh
 
 running && die "already running (pid $pid): ./stop.sh first"
 [[ -x "$SERVER" ]] || die "no server at $SERVER: run scripts/prepare.sh"
-[[ -f "$MODEL_DIR/config.json" ]] || die "no model in $MODEL_DIR"
+[[ -f "$MODEL_DIR/config.json" ]] || die "no model in $MODEL_DIR: run scripts/fetch_pack.sh"
 if lsof -nP -iTCP:"$PORT" -sTCP:LISTEN >/dev/null 2>&1; then die "port $PORT is taken"; fi
 [[ "$HOST" == 127.0.0.1 || -n "$API_KEY" ]] || die "HOST=$HOST opens the server to the network: set API_KEY"
 

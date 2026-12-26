@@ -3,16 +3,25 @@
 Tencent's Hy4.1-flash (42 layers, 512 experts a layer) on a single 128 GB MacBook Pro, with the model's own
 drafter and a 1M context window.
 
-Status: working. The engine changes are on [a TensorFold branch](https://github.com/ajensenwaud/TensorFold/tree/hy41-flash-exl3),
-not in TensorFold itself yet. The model pack is not public yet, so for now this only runs where the pack was made.
+Status: working. TensorFold is taking the engine changes piece by piece: the experts are in
+([#11954](https://github.com/ashhart/TensorFold/pull/11954)), the drafter
+([#11955](https://github.com/ashhart/TensorFold/pull/11955)) and 1M context
+([#12007](https://github.com/ashhart/TensorFold/pull/12007)) are in review. Until the rest lands, this recipe builds
+[a branch](https://github.com/ajensenwaud/TensorFold/tree/hy41-flash-exl3) with all of it.
+
+The model: [ajensenwaud/Hy4.1-flash-EXL3-3.5-MLX4](https://huggingface.co/ajensenwaud/Hy4.1-flash-EXL3-3.5-MLX4).
 
 ## Running it
 
-Needs an M5 Max with 128 GB, Zig 0.17.0 and Xcode's Metal toolchain.
+What you need:
+- An M5 Max with 128 GB, and about 120 GB of free disk
+- Zig 0.17.0 and Xcode's Metal toolchain
+- The 140 W charger: on a 65 W one the battery drains under load and the Mac slows down a lot
 
 ```bash
 brew install webp         # optional: WebP pictures
 scripts/prepare.sh        # compile TensorFold's server, fetch the JPEG library it needs
+scripts/fetch_pack.sh     # the model from Hugging Face (pinned, 112 GB), every large file checked
 ./start.sh                # OpenAI API on 127.0.0.1:8888, model id Hy4.1-flash
 ./stop.sh
 ```
@@ -64,6 +73,9 @@ The MMLU gap is probably real: the 3-bit experts cost a little knowledge. The ot
 ## Known limits
 
 - No video.
+- One conversation at a time: a second request waits for the first.
+- Tool calls work. Forced tool calls and JSON schemas do not: they need TensorFold's grammar library, which this recipe
+  does not build yet.
 - JPEG needs libjpeg-turbo 3.1.4.1 exactly; Homebrew's is newer and TensorFold refuses it. `prepare.sh` keeps its own copy.
 - Small print can be "corrected": it read "soup nozzle" as "soup noodle". The image maths checks out against Tencent's.
 - With thinking off, TensorFold still tells the model to think hard, and replies fall apart. The fix is
@@ -71,11 +83,16 @@ The MMLU gap is probably real: the 3-bit experts cost a little knowledge. The ot
 
 ## What is here
 
+- `scripts/` holds the settings, the build and the download.
 - `tools/make_pack.py` makes the pack from Tencent's weights, `tools/merge_packs.py` joins two packs.
 - `tools/bench/` holds the kernel benchmarks, `results/` the raw scores.
 
-## Credits
+## Credits and licence
 
-Tencent for [Hy4.1-flash](https://huggingface.co/tencent/Hy4.1-flash), Ash Hart for
+Thanks to Tencent for [Hy4.1-flash](https://huggingface.co/tencent/Hy4.1-flash), Ash Hart for
 [TensorFold](https://github.com/ashhart/TensorFold), turboderp for [exllamav3](https://github.com/turboderp-org/exllamav3)'s
-EXL3 format, the vLLM and oMLX contributors whose DFly2.1 code was the reference for the drafter.
+EXL3 format, the vLLM and oMLX contributors whose DFly2.1 code was the reference for the drafter. Full list in
+`CREDITS.md`.
+
+Recipe code: BSD 3-Clause. TensorFold and the changes to it: Apache-2.0. The model: Tencent Hy License 1.0, with a copy
+in the pack.

@@ -9,11 +9,20 @@ command -v zig >/dev/null || die "zig 0.17.0 is not installed (https://ziglang.o
 [[ "$(zig version)" == 0.17.0* ]] || die "zig $(zig version) found, 0.17.0 needed"
 xcrun -f metal >/dev/null 2>&1 || die "Xcode's Metal compiler is missing"
 
-[[ -e "$TF_DIR/.git" ]] || git clone -q --branch "$TF_REF" "$TF_REPO" "$TF_DIR"
+if [[ ! -e "$TF_DIR/.git" ]]; then
+  log "fetching TensorFold"
+  mkdir -p "$(dirname "$TF_DIR")"
+  git clone -q --single-branch --branch "$TF_REF" "$TF_REPO" "$TF_DIR"
+fi
 cd "$TF_DIR"
+if [[ "$(git rev-parse HEAD)" != "$TF_REV" ]]; then
+  [[ -z "$(git status --porcelain)" ]] || die "$TF_DIR has changes of its own: commit them, or set TF_DIR to another folder"
+  git cat-file -e "$TF_REV^{commit}" 2>/dev/null || git fetch -q origin "$TF_REF"
+  git checkout -q --detach "$TF_REV"
+fi
 log "compiling $(git rev-parse --short HEAD) (a first build takes a while)"
 zig build native -Dversion=1.0.0
-log "built $SERVER: ./start.sh"
+log "built $SERVER"
 
 # the JPEG library, taken out of its official package without installing it
 if [[ ! -f "$JPEG_LIB" ]]; then
