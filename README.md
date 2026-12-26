@@ -20,7 +20,7 @@ What you need:
 
 ```bash
 brew install webp         # optional: WebP pictures
-scripts/prepare.sh        # compile TensorFold's server, fetch the JPEG library it needs
+scripts/prepare.sh        # compile TensorFold's server and the libraries it needs, in ~/.hy41flash
 scripts/fetch_pack.sh     # the model from Hugging Face (pinned, 112 GB), every large file checked
 ./start.sh                # OpenAI API on 127.0.0.1:8888, model id Hy4.1-flash
 ./stop.sh
@@ -29,6 +29,7 @@ scripts/fetch_pack.sh     # the model from Hugging Face (pinned, 112 GB), every 
 - Loading takes about three minutes.
 - Settings live in `scripts/config.sh`. Override them in `scripts/local.sh`.
 - Reads PNG, JPEG and WebP pictures, four a request. `VISION=0 ./start.sh` turns that off.
+- Takes tool calls and JSON schemas.
 - `CONTEXT=262144 ./start.sh` leaves more memory for other apps.
 
 ## Model
@@ -74,8 +75,6 @@ The MMLU gap is probably real: the 3-bit experts cost a little knowledge. The ot
 
 - No video.
 - One conversation at a time: a second request waits for the first.
-- Tool calls work. Forced tool calls and JSON schemas do not: they need TensorFold's grammar library, which this recipe
-  does not build yet.
 - JPEG needs libjpeg-turbo 3.1.4.1 exactly; Homebrew's is newer and TensorFold refuses it. `prepare.sh` keeps its own copy.
 - Small print can be "corrected": it read "soup nozzle" as "soup noodle". The image maths checks out against Tencent's.
 - With thinking off, TensorFold still tells the model to think hard, and replies fall apart. The fix is

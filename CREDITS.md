@@ -11,6 +11,7 @@ This recipe stands on other people's work. Thank you to:
 - **vLLM** ([vllm-project/vllm](https://github.com/vllm-project/vllm), Apache-2.0) and **oMLX**: their DFly2.1 code was
   the reference for the drafter.
 - **Zig** ([ziglang.org](https://ziglang.org), MIT): the compiler TensorFold is built with.
+- **xgrammar** ([mlc-ai/xgrammar](https://github.com/mlc-ai/xgrammar), Apache-2.0) for forced tool calls and JSON schemas.
 - **libjpeg-turbo** ([libjpeg-turbo.org](https://libjpeg-turbo.org), IJG/BSD-style) and **libwebp**
   ([chromium.googlesource.com/webm/libwebp](https://chromium.googlesource.com/webm/libwebp), BSD-3-Clause) for JPEG and
   WebP pictures.

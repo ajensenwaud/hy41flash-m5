@@ -14,6 +14,7 @@ TF_REF="${TF_REF:-hy41-flash-exl3}"             # the branch that holds TF_REV
 TF_REV="${TF_REV:-156c08b11b0cdb4ee374daff3feefcc4dbbc321e}"
 TF_DIR="${TF_DIR:-$HOME/.hy41flash/tensorfold}" # the source tree and its build (zig-out/)
 SERVER="$TF_DIR/zig-out/native/bin/tensorfold-native"
+XGRAMMAR_TAG="v0.2.8"                          # forced tool calls and JSON schemas; TensorFold takes this release only
 
 # --- serving -------------------------------------------------------------------------------------------------------
 HOST="${HOST:-127.0.0.1}"                      # this Mac only; any other address needs API_KEY
@@ -29,6 +30,7 @@ MIN_FREE_GIB="${MIN_FREE_GIB:-95}"             # start.sh refuses a Mac with les
 RUN_DIR="${RUN_DIR:-$HOME/.hy41flash}"
 PID_FILE="$RUN_DIR/server.pid"
 LOG_FILE="$RUN_DIR/server.log"
+XGRAMMAR_DIR="$RUN_DIR/xgrammar"
 JPEG_LIB="$RUN_DIR/lib/libturbojpeg.0.dylib"   # TensorFold reads JPEGs with libjpeg-turbo 3.1.4.1 and no other release
 
 [[ -f "$(dirname "${BASH_SOURCE[0]}")/local.sh" ]] && source "$(dirname "${BASH_SOURCE[0]}")/local.sh"

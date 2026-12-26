@@ -16,12 +16,13 @@ import urllib.request
 from pathlib import Path
 
 ROWS = "https://datasets-server.huggingface.co/rows?dataset={}&config={}&split=test&offset={}&length={}"
-CACHE = Path("/tmp/ev")
+CACHE = Path.home() / ".cache" / "hy41flash"
 MODE, END = 120039, 120025  # the reasoning_mode and end-of-turn tokens
 
 
 def rows(name, config, count, total):
     """`count` rows in blocks of 20 spread evenly over the test set."""
+    CACHE.mkdir(parents=True, exist_ok=True)
     path = CACHE / f"{name.replace('/', '_')}-{count}.json"
     if not path.is_file():
         out, blocks = [], count // 20

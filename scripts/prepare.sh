@@ -20,8 +20,15 @@ if [[ "$(git rev-parse HEAD)" != "$TF_REV" ]]; then
   git cat-file -e "$TF_REV^{commit}" 2>/dev/null || git fetch -q origin "$TF_REF"
   git checkout -q --detach "$TF_REV"
 fi
+if [[ ! -e "$XGRAMMAR_DIR/.git" ]]; then
+  log "fetching xgrammar $XGRAMMAR_TAG"
+  rm -rf "$XGRAMMAR_DIR.part"
+  git -c advice.detachedHead=false clone -q --depth 1 --branch "$XGRAMMAR_TAG" --recurse-submodules --shallow-submodules \
+    https://github.com/mlc-ai/xgrammar "$XGRAMMAR_DIR.part"
+  mv "$XGRAMMAR_DIR.part" "$XGRAMMAR_DIR"
+fi
 log "compiling $(git rev-parse --short HEAD) (a first build takes a while)"
-zig build native -Dversion=1.0.0
+zig build native grammar -Dversion=1.0.0 -Dxgrammar="$XGRAMMAR_DIR"
 log "built $SERVER"
 
 # the JPEG library, taken out of its official package without installing it
