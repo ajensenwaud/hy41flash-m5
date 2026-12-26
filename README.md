@@ -61,6 +61,20 @@ Greedy, one conversation, thinking off, at the end of each fill.
 
 ## Quality
 
+Thinking on, at Tencent's sampling (temperature 0.9, top-p 1), one try a question (`tools/benchmark.py`).
+
+| Test | Questions | Right | Ran out of room |
+|---|---|---|---|
+| HumanEval, coding | all 164 | 95.7 % | 7 |
+| GSM8K, maths | 200 | 97.0 % | 0 |
+| MMLU-Pro, hard knowledge | 100 | 84.0 % | 4 |
+
+- An answer gets 16,384 tokens, thinking included. One that runs out counts as wrong.
+- These are samples: with 100 or 200 questions, a score can be several points off either way.
+- Tencent's card has no scores for this setting, so there is nothing to compare with directly.
+
+Against an all-4-bit pack, to see what the 3-bit experts cost:
+
 Thinking off, greedy (`tools/quality.py`).
 
 | | This pack | All 4-bit MLX |

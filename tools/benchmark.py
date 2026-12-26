@@ -1,14 +1,11 @@
 """Quality on public questions, thinking on, at Tencent's sampling (temperature 0.9, top-p 1, fixed seeds).
 
 - humaneval: all 164 coding tasks; each answer runs against its tests with no network and no writes outside a temp folder.
-- gsm8k: 500 maths word problems. mmlu_pro: 500 questions with up to ten options.
-- global_mmlu: Global-MMLU-Lite, 22 questions in each of 23 languages.
-- mmmu: MMMU's validation set, ten multiple-choice questions with pictures from each of 30 subjects.
+- gsm8k: up to 500 maths word problems.
+- mmlu_pro: up to 500 questions with up to ten options, ordered so that the first 100 hold every subject in proportion.
 - An answer that runs out of tokens counts as wrong. Run it again to carry on where it stopped.
 - Usage: python3 tools/benchmark.py PORT OUT_DIR [--first N] [test ...]
 """
-import ast
-import base64
 import json
 import re
 import subprocess
@@ -54,23 +51,9 @@ def rows(dataset, config, split, count):
     return json.loads(path.read_text())
 
 
-def configs(dataset, split):
-    return sorted({s["config"] for s in json.loads(fetch(f"{API}/splits?dataset={urllib.parse.quote(dataset)}"))["splits"] if s["split"] == split})
-
-
 def choice(question, options):
     listed = "\n".join(f"{LETTERS[i]}. {o}" for i, o in enumerate(options))
     return f"{question}\n\n{listed}\n\nFinish with one line: Answer: followed by the letter of the right option."
-
-
-def picture(url):
-    path = CACHE / "pictures" / re.sub(r"[^A-Za-z0-9.]+", "_", urllib.parse.urlparse(url).path)[-150:]
-    if not path.is_file():
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_bytes(fetch(url))
-    data = path.read_bytes()
-    kind = "png" if data[:4] == b"\x89PNG" else "webp" if data[8:12] == b"WEBP" else "jpeg"
-    return {"type": "image_url", "image_url": {"url": f"data:image/{kind};base64," + base64.b64encode(data).decode()}}
 
 
 def humaneval():
@@ -84,26 +67,10 @@ def gsm8k():
 
 
 def mmlu_pro():
-    for r in rows("TIGER-Lab/MMLU-Pro", "default", "test", 500):
+    found = rows("TIGER-Lab/MMLU-Pro", "default", "test", 500)
+    # the set is sorted by subject: take every fifth question, then those between
+    for r in [r for start in (0, 2, 1, 4, 3) for r in found[start::5]]:
         yield str(r["question_id"]), choice(r["question"], r["options"]), r["answer"]
-
-
-def global_mmlu():
-    for lang in configs("CohereLabs/Global-MMLU-Lite", "test"):
-        for r in rows("CohereLabs/Global-MMLU-Lite", lang, "test", 22):
-            yield f"{lang}/{r['sample_id']}", choice(r["question"], [r["option_" + c] for c in "abcd"]), r["answer"]
-
-
-def mmmu():
-    for subject in configs("MMMU/MMMU", "validation"):
-        taken = 0
-        for r in rows("MMMU/MMMU", subject, "validation", 30):
-            shown = [r[f"image_{i}"] for i in range(1, 8) if r.get(f"image_{i}")]
-            if taken == 10 or r["question_type"] != "multiple-choice" or not 1 <= len(shown) <= 4:
-                continue
-            taken += 1
-            text = choice(r["question"], ast.literal_eval(r["options"]))
-            yield r["id"], lambda shown=shown, text=text: [picture(s["src"]) for s in shown] + [{"type": "text", "text": text}], r["answer"]
 
 
 def number(s):
@@ -152,7 +119,7 @@ def ask(port, content, seed):
     return c["message"].get("content") or "", c["finish_reason"], reply["usage"]["completion_tokens"]
 
 
-TESTS = {f.__name__: f for f in (humaneval, gsm8k, global_mmlu, mmlu_pro, mmmu)}
+TESTS = {f.__name__: f for f in (humaneval, gsm8k, mmlu_pro)}
 
 
 def main():
@@ -168,17 +135,17 @@ def main():
         path = out / f"{test}.jsonl"
         done = {json.loads(line)["id"]: json.loads(line) for line in path.read_text().splitlines()} if path.is_file() else {}
         with open(path, "a") as f:
-            for i, (name, content, want) in enumerate(TESTS[test]()):
-                if i == first:
-                    break
+            asked = list(TESTS[test]())[:first]
+            for i, (name, content, want) in enumerate(asked):
                 if name in done:
                     continue
                 t = time.time()
-                text, finish, tokens = ask(port, content() if callable(content) else content, 1000 + i)
+                text, finish, tokens = ask(port, content, 1000 + i)
                 row = {"id": name, "right": finish == "stop" and right(test, text, want), "finish": finish, "tokens": tokens, "seconds": round(time.time() - t, 1), "reply": text}
                 done[name] = row
                 f.write(json.dumps(row, ensure_ascii=False) + "\n")
                 f.flush()
+        done = {q[0]: done[q[0]] for q in asked}
         n = max(1, len(done))
         good, cut = sum(r["right"] for r in done.values()), sum(r["finish"] != "stop" for r in done.values())
         took, tokens = sum(r["seconds"] for r in done.values()), sum(r["tokens"] for r in done.values())

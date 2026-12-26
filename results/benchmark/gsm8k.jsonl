@@ -1,0 +1,200 @@
+{"id": "0", "right": true, "finish": "stop", "tokens": 341, "seconds": 6.6, "reply": "16 − 3 − 4 = 9 eggs remaining.  \n9 × 2 = 18 dollars.\n\nAnswer: 18"}
+{"id": "1", "right": true, "finish": "stop", "tokens": 350, "seconds": 6.9, "reply": "Answer: 3"}
+{"id": "2", "right": true, "finish": "stop", "tokens": 1587, "seconds": 32.9, "reply": "The 150% increase is on the original $80,000 value: $80,000 × 1.5 = $120,000 increase, so the new value is $200,000.\n\nTotal cost: $80,000 + $50,000 = $130,000  \nProfit: $200,000 − $130,000 = $70,000\n\nAnswer: 70000"}
+{"id": "3", "right": true, "finish": "stop", "tokens": 570, "seconds": 12.0, "reply": "Answer: 540"}
+{"id": "4", "right": true, "finish": "stop", "tokens": 457, "seconds": 8.7, "reply": "Total daily feed: 20 × 3 = 60 cups.  \nAlready given: 15 + 25 = 40 cups.  \nFinal meal: 60 − 40 = 20 cups.\n\nAnswer: 20"}
+{"id": "5", "right": true, "finish": "stop", "tokens": 597, "seconds": 13.6, "reply": "Answer: 64"}
+{"id": "6", "right": true, "finish": "stop", "tokens": 370, "seconds": 7.2, "reply": "Answer: 260"}
+{"id": "7", "right": true, "finish": "stop", "tokens": 1097, "seconds": 23.9, "reply": "Answer: 160"}
+{"id": "8", "right": true, "finish": "stop", "tokens": 985, "seconds": 19.1, "reply": "He starts 180 miles from home after driving \\(3 \\times 60 = 180\\) miles.\n\nOn the way back:\n- First 2 hours: \\(0\\) miles\n- Next 0.5 hours: \\(0.5 \\times 30 = 15\\) miles\n- Remaining 1.5 hours: \\(1.5 \\times 80 = 120\\) miles\n\nTotal distance back: \\(15 + 120 = 135\\) miles.\n\nDistance remaining from home: \\(180 - 135 = 45\\) miles.\n\nAnswer: 45"}
+{"id": "9", "right": true, "finish": "stop", "tokens": 468, "seconds": 10.2, "reply": "Answer: 460"}
+{"id": "10", "right": true, "finish": "stop", "tokens": 752, "seconds": 13.7, "reply": "First month: 60  \nSecond month: 3 × 60 = 180  \nThird month: 180 × 70% = 126  \nTotal: 60 + 180 + 126 = 366\n\nAnswer: 366"}
+{"id": "11", "right": true, "finish": "stop", "tokens": 300, "seconds": 6.1, "reply": "Answer: 694"}
+{"id": "12", "right": false, "finish": "stop", "tokens": 3716, "seconds": 87.4, "reply": "Each year, the tree brings in \\(7 \\times \\$1.50 = \\$10.50\\). After yearly care costs, that is \\(\\$10.50 - \\$3 = \\$7.50\\) per year.\n\nTo recover the \\(\\$90\\) planting cost: \\(\\$90 \\div \\$7.50 = 12\\).\n\nAnswer: 12"}
+{"id": "13", "right": true, "finish": "stop", "tokens": 1655, "seconds": 34.8, "reply": "After selling half of what was left at the orange house, Melanie had 5, so before that she had 10.\n\nBefore selling 2 at the red house, she had 12. Those 12 were the \\(\\frac{2}{3}\\) left after selling \\(\\frac{1}{3}\\) at the green house, so she started with 18.\n\nAnswer: 18"}
+{"id": "14", "right": true, "finish": "stop", "tokens": 816, "seconds": 17.0, "reply": "Answer: 60"}
+{"id": "15", "right": true, "finish": "stop", "tokens": 762, "seconds": 17.0, "reply": "Answer: 125"}
+{"id": "16", "right": true, "finish": "stop", "tokens": 1071, "seconds": 21.5, "reply": "Answer: 230"}
+{"id": "17", "right": true, "finish": "stop", "tokens": 877, "seconds": 16.3, "reply": "Teaching: 35 × 20 = 700 per week  \nCoaching: 15 × 30 = 450 per week  \nTotal weekly: 700 + 450 = 1,150  \nAnnual: 1,150 × 50 = 57,500\n\nAnswer: 57500"}
+{"id": "18", "right": true, "finish": "stop", "tokens": 673, "seconds": 13.9, "reply": "Answer: 7"}
+{"id": "19", "right": true, "finish": "stop", "tokens": 536, "seconds": 9.9, "reply": "Total time needed: \\(12 \\div 4 = 3\\) hours.\n\nShe has already spent \\(1 + 1 = 2\\) hours and walked \\(4 + 2 = 6\\) miles, leaving 6 miles and 1 hour.\n\nRequired speed: \\(6 \\div 1 = 6\\).\n\nAnswer: 6"}
+{"id": "20", "right": true, "finish": "stop", "tokens": 488, "seconds": 9.4, "reply": "Answer: 40"}
+{"id": "21", "right": true, "finish": "stop", "tokens": 241, "seconds": 4.7, "reply": "Answer: 14"}
+{"id": "22", "right": true, "finish": "stop", "tokens": 495, "seconds": 10.4, "reply": "Each trip costs $7 + $7 = $14, so $42 ÷ $14 = 3 trips.\n\nAnswer: 3"}
+{"id": "23", "right": true, "finish": "stop", "tokens": 451, "seconds": 8.9, "reply": "Available capacity: 5000 − 3755 = 1245 pounds.\n\nEach box weighs 15 pounds, so 1245 ÷ 15 = 83.\n\nAnswer: 83"}
+{"id": "24", "right": true, "finish": "stop", "tokens": 1219, "seconds": 24.6, "reply": "25% of $40.00 is $10.00.\n\nTotal: $40.00 + $10.00 + $3.00 + $4.00 = $57.00\n\nAnswer: 57"}
+{"id": "25", "right": true, "finish": "stop", "tokens": 434, "seconds": 9.3, "reply": "Answer: 187"}
+{"id": "26", "right": true, "finish": "stop", "tokens": 987, "seconds": 20.6, "reply": "Answer: 17"}
+{"id": "27", "right": true, "finish": "stop", "tokens": 798, "seconds": 15.8, "reply": "Answer: 1430"}
+{"id": "28", "right": true, "finish": "stop", "tokens": 1448, "seconds": 27.9, "reply": "From year 20 to year 40 is 20 years, and 20 × 5% = 100% of the $50,000 pension.  \nAfter 30 years, she has 10 accrual years: 10 × 5% = 50%.  \n50% × $50,000 = $25,000.\n\nAnswer: 25000"}
+{"id": "29", "right": true, "finish": "stop", "tokens": 566, "seconds": 11.3, "reply": "First 6 months: 6 × $140 = $840  \nNext 6 months: 6 × $126 = $756  \nTotal: $840 + $756 = $1,596\n\nAnswer: 1596"}
+{"id": "30", "right": true, "finish": "stop", "tokens": 822, "seconds": 17.4, "reply": "She used 4 gallons to travel 100 miles, so her car gets \\(100 \\div 4 = 25\\) miles per gallon. With a 12-gallon tank, she can drive \\(25 \\times 12 = 300\\) miles.\n\nAnswer: 300"}
+{"id": "31", "right": true, "finish": "stop", "tokens": 673, "seconds": 13.1, "reply": "Reading time is half of 2 hours, so 1 hour. Each time is 2 + 1 = 3 hours.\n\nHe does this 3 × 4 = 12 times in 4 weeks, so 12 × 3 = 36 hours.\n\nAnswer: 36"}
+{"id": "32", "right": true, "finish": "stop", "tokens": 465, "seconds": 9.7, "reply": "Answer: 48"}
+{"id": "33", "right": true, "finish": "stop", "tokens": 892, "seconds": 17.4, "reply": "Diamonds = 175  \nRubies = 175 − 35 = 140  \nEmeralds = 2 × 140 = 280  \nTotal = 175 + 140 + 280 = 595\n\nAnswer: 595"}
+{"id": "34", "right": true, "finish": "stop", "tokens": 471, "seconds": 9.0, "reply": "Twice as many boys as 60 girls is 120 boys, so there are 180 students total. With 5 students per teacher, 180 ÷ 5 = 36 teachers.\n\nAnswer: 36"}
+{"id": "35", "right": true, "finish": "stop", "tokens": 747, "seconds": 16.0, "reply": "Answer: 60"}
+{"id": "36", "right": true, "finish": "stop", "tokens": 786, "seconds": 16.2, "reply": "Answer: 7425"}
+{"id": "37", "right": true, "finish": "stop", "tokens": 485, "seconds": 10.2, "reply": "Answer: 60"}
+{"id": "38", "right": true, "finish": "stop", "tokens": 454, "seconds": 9.8, "reply": "Answer: 221"}
+{"id": "39", "right": true, "finish": "stop", "tokens": 866, "seconds": 17.8, "reply": "Interest per phone: 2% × $150 = $3, so each phone costs $153.  \nTotal cost: 5 × $153 = $765.  \nMonthly payment: $765 ÷ 3 = $255.\n\nAnswer: 255"}
+{"id": "40", "right": true, "finish": "stop", "tokens": 615, "seconds": 13.3, "reply": "Answer: 50"}
+{"id": "41", "right": true, "finish": "stop", "tokens": 649, "seconds": 13.5, "reply": "Answer: 28"}
+{"id": "42", "right": true, "finish": "stop", "tokens": 1204, "seconds": 23.9, "reply": "Answer: 45"}
+{"id": "43", "right": true, "finish": "stop", "tokens": 1108, "seconds": 23.0, "reply": "She rows 20 ft in 16 seconds, so in 64 seconds she rows 4 × 20 = 80 ft.\n\nThe leak adds 2 liters per 10 ft, so 80 ft means 8 × 2 = 16 liters.\n\nAnswer: 16"}
+{"id": "44", "right": true, "finish": "stop", "tokens": 752, "seconds": 15.1, "reply": "Answer: 24"}
+{"id": "45", "right": true, "finish": "stop", "tokens": 345, "seconds": 6.7, "reply": "Answer: 25"}
+{"id": "46", "right": true, "finish": "stop", "tokens": 1155, "seconds": 24.0, "reply": "Jamal’s phone holds 1800 photos, which is 6 times Brittany’s, so Brittany’s holds 300. Brittany’s 300 is 50 times the number of ducks, so there are 6 ducks.\n\nAnswer: 6"}
+{"id": "47", "right": true, "finish": "stop", "tokens": 717, "seconds": 14.2, "reply": "Original cost: \\(10 \\times 10 + 5 \\times 16 = 180\\)\n\nWith a 50% price increase, selling price is \\(180 \\times 1.5 = 270\\)\n\nProfit: \\(270 - 180 = 90\\)\n\nAnswer: 90"}
+{"id": "48", "right": true, "finish": "stop", "tokens": 1394, "seconds": 29.5, "reply": "Answer: 42"}
+{"id": "49", "right": true, "finish": "stop", "tokens": 860, "seconds": 16.8, "reply": "2 pairs × 3 children = 6 pairs.  \n6 × $60 = $360.\n\nAnswer: 360"}
+{"id": "50", "right": true, "finish": "stop", "tokens": 531, "seconds": 9.8, "reply": "Initial vehicles: 2 × 5 = 10  \nSecond-day vehicles: 30 − 10 = 20  \nSecond-day containers: 20 ÷ 5 = 4\n\nAnswer: 4"}
+{"id": "51", "right": false, "finish": "stop", "tokens": 4686, "seconds": 100.3, "reply": "Assuming Lylah received the same 40% increase:\n\nAdrien four years later: \\(40000 \\times 1.4 = 56000\\)\n\nLylah four years ago: \\(40000 \\div 1.3\\)\n\nLylah four years later: \\((40000 \\div 1.3) \\times 1.4 = 43076.92\\)\n\nTotal: \\(56000 + 43076.92 = 99076.92\\)\n\nAnswer: 99076.92"}
+{"id": "52", "right": true, "finish": "stop", "tokens": 843, "seconds": 17.5, "reply": "Using 4 weeks per month: \\(2 \\times 30 = 60\\) sheets per week, and \\(60 \\times 4 = 240\\) sheets per month.\n\nAnswer: 240"}
+{"id": "53", "right": true, "finish": "stop", "tokens": 712, "seconds": 13.3, "reply": "Kael brought 10 apples and 4 oranges.  \nTotal fruits: 5 + 8 + 10 + 4 = 27.\n\nAnswer: 27"}
+{"id": "54", "right": true, "finish": "stop", "tokens": 782, "seconds": 15.5, "reply": "Answer: 48"}
+{"id": "55", "right": true, "finish": "stop", "tokens": 343, "seconds": 6.3, "reply": "Answer: 50"}
+{"id": "56", "right": true, "finish": "stop", "tokens": 670, "seconds": 14.2, "reply": "Jennie stamped \\(\\frac{1}{3} \\times 60 = 20\\) letters.\n\nSo the already-stamped pile originally had \\(30 - 20 = 10\\) letters.\n\nAnswer: 10"}
+{"id": "57", "right": true, "finish": "stop", "tokens": 5491, "seconds": 123.9, "reply": "Answer: 10"}
+{"id": "58", "right": true, "finish": "stop", "tokens": 319, "seconds": 5.5, "reply": "Fish sausages: 38 + 6 = 44  \nTotal sausages: 38 + 44 = 82  \n\nAnswer: 82"}
+{"id": "59", "right": true, "finish": "stop", "tokens": 304, "seconds": 5.4, "reply": "Answer: 120"}
+{"id": "60", "right": true, "finish": "stop", "tokens": 546, "seconds": 10.6, "reply": "20% of the original $20 price is $4.\n\nThere are 36 ÷ 2 = 18 two-month periods, so the total increase is 18 × $4 = $72.\n\n$20 + $72 = $92\n\nAnswer: 92"}
+{"id": "61", "right": true, "finish": "stop", "tokens": 782, "seconds": 13.6, "reply": "5 red cars × $4 = $20  \n3 action figures × $5 = $15  \nDoll = 3 action figures = $15  \n\nTotal = $20 + $15 + $15 = $50\n\nAnswer: 50"}
+{"id": "62", "right": true, "finish": "stop", "tokens": 612, "seconds": 12.8, "reply": "Answer: 15"}
+{"id": "63", "right": true, "finish": "stop", "tokens": 782, "seconds": 17.4, "reply": "Answer: 77"}
+{"id": "64", "right": true, "finish": "stop", "tokens": 762, "seconds": 15.4, "reply": "Answer: 5"}
+{"id": "65", "right": true, "finish": "stop", "tokens": 877, "seconds": 16.8, "reply": "Let Brooke’s age be \\(b\\), so Seth’s age is \\(2b\\). In 2 years: \\((b+2)+(2b+2)=28\\), so \\(3b+4=28\\), giving \\(b=8\\). Seth is \\(2 \\times 8 = 16\\).\n\nAnswer: 16"}
+{"id": "66", "right": true, "finish": "stop", "tokens": 479, "seconds": 9.5, "reply": "Answer: 18"}
+{"id": "67", "right": true, "finish": "stop", "tokens": 525, "seconds": 10.4, "reply": "Answer: 120"}
+{"id": "68", "right": true, "finish": "stop", "tokens": 735, "seconds": 15.0, "reply": "Hat: $25. Jacket: 3 × $25 = $75. Pants: average of $25 and $75 = $50. Total: $25 + $75 + $50 = $150.\n\nAnswer: 150"}
+{"id": "69", "right": true, "finish": "stop", "tokens": 482, "seconds": 10.3, "reply": "Answer: 1210"}
+{"id": "70", "right": true, "finish": "stop", "tokens": 641, "seconds": 10.5, "reply": "Sally Thirtytwo is 8, so Sally Four is 8.  \nGranny Red is 2 × 8 = 16.  \nSally Two is 16 + 3 = 19.  \nTotal: 8 + 8 + 16 + 19 = 51.\n\nAnswer: 51"}
+{"id": "71", "right": true, "finish": "stop", "tokens": 399, "seconds": 6.8, "reply": "Minimum monthly payments: $300 + $200 + $500 = $1,000.\n\nPaying 50% more: $1,000 × 1.5 = $1,500 per month.\n\nIn one year: $1,500 × 12 = $18,000.\n\nAnswer: 18000"}
+{"id": "72", "right": true, "finish": "stop", "tokens": 1268, "seconds": 27.4, "reply": "Each potato takes 90 + 5 = 95 seconds. For 60 potatoes, that’s 5700 seconds, or 95 minutes.\n\nAnswer: 95"}
+{"id": "73", "right": true, "finish": "stop", "tokens": 393, "seconds": 7.9, "reply": "Answer: 15"}
+{"id": "74", "right": true, "finish": "stop", "tokens": 742, "seconds": 16.1, "reply": "Answer: 100"}
+{"id": "75", "right": true, "finish": "stop", "tokens": 1044, "seconds": 19.0, "reply": "Rent: 6000 × 1/4 = 1500  \nCar fuel: 6000 × 1/3 = 2000  \nRemaining after rent and fuel: 6000 − 1500 − 2000 = 2500  \nCharity donation: 2500 × 1/2 = 1250  \nRemaining after charity: 2500 − 1250 = 1250  \nDaughter and wife: 200 + 700 = 900  \nMoney left: 1250 − 900 = 350\n\nAnswer: 350"}
+{"id": "76", "right": true, "finish": "stop", "tokens": 476, "seconds": 8.4, "reply": "Monic has 40 − 4 = 36 crabs.\nRani has 36 + 10 = 46 crabs.\nTotal = 40 + 36 + 46 = 122.\n\nAnswer: 122"}
+{"id": "77", "right": true, "finish": "stop", "tokens": 477, "seconds": 9.7, "reply": "He tutored 5 + 8 = 13 hours, so he earned 13 × 10 = 130.\n\nAnswer: 130"}
+{"id": "78", "right": true, "finish": "stop", "tokens": 393, "seconds": 7.8, "reply": "Answer: 20"}
+{"id": "79", "right": true, "finish": "stop", "tokens": 780, "seconds": 14.4, "reply": "The 200 pink calla lilies were five times the number of white carnations, so there were 200 ÷ 5 = 40 white carnations.  \nRed roses were four times the white carnations, so 40 × 4 = 160.\n\nAnswer: 160"}
+{"id": "80", "right": true, "finish": "stop", "tokens": 867, "seconds": 17.2, "reply": "Total owed: $2000 + 10% of $2000 = $2200  \nTotal paid: 12 × $165 = $1980  \nRemaining balance: $2200 − $1980 = $220\n\nAnswer: 220"}
+{"id": "81", "right": true, "finish": "stop", "tokens": 411, "seconds": 8.5, "reply": "Answer: 15"}
+{"id": "82", "right": true, "finish": "stop", "tokens": 532, "seconds": 10.6, "reply": "Answer: 45"}
+{"id": "83", "right": true, "finish": "stop", "tokens": 511, "seconds": 9.3, "reply": "Naomi scored 68.\n\nYuri scored \\( \\frac{68}{2} + 10 = 44 \\).\n\nBrianna scored \\( 68 + 17 = 85 \\).\n\nSo Jojo scored \\( 251 - (68 + 44 + 85) = 54 \\).\n\nAnswer: 54"}
+{"id": "84", "right": true, "finish": "stop", "tokens": 226, "seconds": 4.5, "reply": "Answer: 70"}
+{"id": "85", "right": true, "finish": "stop", "tokens": 1127, "seconds": 24.6, "reply": "After using 90 liters, 30 liters remained. She collected twice that amount in rainwater: 2 × 30 = 60 liters. So the tank now has 30 + 60 = 90 liters.\n\nAnswer: 90"}
+{"id": "86", "right": true, "finish": "stop", "tokens": 338, "seconds": 6.9, "reply": "Answer: 140"}
+{"id": "87", "right": true, "finish": "stop", "tokens": 512, "seconds": 11.5, "reply": "Answer: 20000"}
+{"id": "88", "right": true, "finish": "stop", "tokens": 383, "seconds": 7.6, "reply": "Answer: 180"}
+{"id": "89", "right": true, "finish": "stop", "tokens": 414, "seconds": 7.8, "reply": "Answer: 9"}
+{"id": "90", "right": true, "finish": "stop", "tokens": 682, "seconds": 13.5, "reply": "Water cards: 40 − 8 = 32  \nTotal cards: 30 + (20 + 14) + 32 = 96  \n32/96 = 33.33%, rounded to 33\n\nAnswer: 33"}
+{"id": "91", "right": true, "finish": "stop", "tokens": 1103, "seconds": 21.5, "reply": "Total cost: 6.50 + 2.00 + 1.00 + 1.00 + 0.50 + 3.00 = 14.00. After the $5.00 gift card, he owes 14.00 − 5.00 = 9.00.\n\nAnswer: 9.00"}
+{"id": "92", "right": true, "finish": "stop", "tokens": 991, "seconds": 21.1, "reply": "Kalinda’s mom places 2 pieces per minute, so together they place 6 pieces per minute. 360 ÷ 6 = 60 minutes = 1 hour.\n\nAnswer: 1"}
+{"id": "93", "right": true, "finish": "stop", "tokens": 427, "seconds": 8.2, "reply": "After two months, 30% of 120 were ready: 36 melons.  \nRemaining: 120 − 36 = 84 melons.\n\nTwo weeks later, 3/4 of the remaining 84 were ready: 63 melons.  \nNot ready: 84 − 63 = 21 melons.\n\nAnswer: 21"}
+{"id": "94", "right": true, "finish": "stop", "tokens": 559, "seconds": 10.9, "reply": "Each car costs $20,000 plus 10% tax ($2,000) plus $1,000 registration, for a total of $23,000 per car.\n\nFor 12 cars: 12 × 23,000 = 276,000\n\nAnswer: 276000"}
+{"id": "95", "right": true, "finish": "stop", "tokens": 1343, "seconds": 29.4, "reply": "Answer: 50"}
+{"id": "96", "right": true, "finish": "stop", "tokens": 446, "seconds": 8.6, "reply": "Half of 50 ants is 25 bugs. Total insects: 50 + 25 = 75.\n\nAnswer: 75"}
+{"id": "97", "right": true, "finish": "stop", "tokens": 505, "seconds": 10.0, "reply": "One-third of 36 is 12, and another one-third is 12. So 36 − 12 − 12 = 12.\n\nAnswer: 12"}
+{"id": "98", "right": true, "finish": "stop", "tokens": 2035, "seconds": 44.4, "reply": "Answer: 21"}
+{"id": "99", "right": false, "finish": "stop", "tokens": 3082, "seconds": 68.3, "reply": "Answer: 11"}
+{"id": "100", "right": true, "finish": "stop", "tokens": 592, "seconds": 12.7, "reply": "Answer: 762"}
+{"id": "101", "right": true, "finish": "stop", "tokens": 443, "seconds": 7.8, "reply": "Each house has 3 × 2 = 6 bedroom windows, plus 4 additional windows, for 10 windows per house. With 2 houses, that is 2 × 10 = 20 windows.\n\nAnswer: 20"}
+{"id": "102", "right": true, "finish": "stop", "tokens": 501, "seconds": 10.1, "reply": "Answer: 5.00"}
+{"id": "103", "right": true, "finish": "stop", "tokens": 623, "seconds": 11.1, "reply": "The collar takes \\(900 \\div 10 = 90\\) stitches.\n\nThe rosette takes \\(2 \\times 90 = 180\\) stitches.\n\nRemaining stitches for the two sleeves:\n\n\\(1800 - 900 - 90 - 180 = 630\\)\n\nEach sleeve takes:\n\n\\(630 \\div 2 = 315\\)\n\nAnswer: 315"}
+{"id": "104", "right": true, "finish": "stop", "tokens": 511, "seconds": 11.3, "reply": "Answer: 3200"}
+{"id": "105", "right": true, "finish": "stop", "tokens": 800, "seconds": 15.0, "reply": "Solo song: 54 lines\n\nFirst scene: \\(2 \\times 54 = 108\\) total lines, and \\(\\frac{1}{3}\\) are Sean’s: \\(108 \\div 3 = 36\\)\n\nSecond scene: \\(54 + 6 = 60\\) total lines, and \\(\\frac{4}{5}\\) are Sean’s: \\(60 \\times \\frac{4}{5} = 48\\)\n\nTotal: \\(54 + 36 + 48 = 138\\)\n\nAnswer: 138"}
+{"id": "106", "right": true, "finish": "stop", "tokens": 576, "seconds": 10.9, "reply": "A: \\( \\frac{2}{5} \\times 80 = 32 \\), leaving \\(48\\).\n\nB: \\( \\frac{1}{2} \\times 48 = 24 \\), leaving \\(24\\).\n\nC: \\( \\frac{5}{8} \\times 24 = 15 \\), leaving \\(24 - 15 = 9\\) for D.\n\nAnswer: 9"}
+{"id": "107", "right": true, "finish": "stop", "tokens": 377, "seconds": 7.2, "reply": "Small holes: 30 × 3 = 90 minutes  \nLarge holes: 15 × 10 = 150 minutes  \nTotal: 90 + 150 = 240 minutes = 4 hours\n\nAnswer: 4"}
+{"id": "108", "right": true, "finish": "stop", "tokens": 439, "seconds": 8.7, "reply": "Answer: 40"}
+{"id": "109", "right": true, "finish": "stop", "tokens": 6321, "seconds": 149.9, "reply": "Let Sam’s current age be \\(s\\). Then Ruby’s current age is \\(6s\\).\n\nIn 9 years:  \n\\(6s + 9 = 3(s + 9)\\)  \n\\(6s + 9 = 3s + 27\\)  \n\\(3s = 18\\)  \n\\(s = 6\\)\n\nAnswer: 6"}
+{"id": "110", "right": true, "finish": "stop", "tokens": 1148, "seconds": 24.9, "reply": "Answer: 7.00"}
+{"id": "111", "right": true, "finish": "stop", "tokens": 612, "seconds": 11.5, "reply": "Answer: 2450"}
+{"id": "112", "right": true, "finish": "stop", "tokens": 592, "seconds": 11.9, "reply": "12 team members + 3 coaches + (12 × 2) guests = 39 people.  \n39 ÷ 3 = 13 pizzas.  \n13 × $15 = $195.\n\nAnswer: 195"}
+{"id": "113", "right": true, "finish": "stop", "tokens": 736, "seconds": 15.4, "reply": "The 8 topaz gemstones take up 8 inches total. The remaining length is 25 − 8 = 17 inches. Each sterling silver bead is 1/4 inch, so 17 ÷ 1/4 = 68 beads.\n\nAnswer: 68"}
+{"id": "114", "right": true, "finish": "stop", "tokens": 651, "seconds": 12.3, "reply": "First week: 20 + 40 + 60 = 120  \nSecond week: 40 + 80 + 120 = 240  \nTotal: 120 + 240 = 360\n\nAnswer: 360"}
+{"id": "115", "right": true, "finish": "stop", "tokens": 252, "seconds": 5.6, "reply": "Answer: 21"}
+{"id": "116", "right": true, "finish": "stop", "tokens": 212, "seconds": 4.2, "reply": "Answer: 90"}
+{"id": "117", "right": true, "finish": "stop", "tokens": 437, "seconds": 7.4, "reply": "Three rows of 8 stars give 24 stars, and two rows of 6 stars give 12 stars, totaling 36 stars. That leaves 76 − 36 = 40 stars, which make 40 ÷ 5 = 8 rows of 5 stars.\n\nAnswer: 8"}
+{"id": "118", "right": false, "finish": "stop", "tokens": 3310, "seconds": 75.0, "reply": "Each truck can carry at most ⌊2000 ÷ 75⌋ = 26 whole flagstones, since 27 would weigh 2,025 pounds. Three trucks could carry only 78 flagstones, so 4 trucks are needed.\n\nAnswer: 4"}
+{"id": "119", "right": true, "finish": "stop", "tokens": 826, "seconds": 16.8, "reply": "The slow car travels at half of 60 mph, which is 30 mph. Time = 480 ÷ 30 = 16 hours.\n\nAnswer: 16"}
+{"id": "120", "right": true, "finish": "stop", "tokens": 4116, "seconds": 98.9, "reply": "Each new record requires 2 old records, so 7 new records require 7 × 2 = 14 old records.\n\nAnswer: 14"}
+{"id": "121", "right": true, "finish": "stop", "tokens": 4337, "seconds": 99.2, "reply": "Junior programmers: \\( \\frac{2}{5} \\times 100 = 40 \\)\n\nSenior programmers: \\(100 - 40 = 60\\)\n\nSenior pay: \\(2000 + 400 = 2400\\)\n\nTotal monthly pay: \\(40 \\times 2000 + 60 \\times 2400 = 224000\\)\n\nAnswer: 224000"}
+{"id": "122", "right": true, "finish": "stop", "tokens": 891, "seconds": 18.6, "reply": "Answer: 14"}
+{"id": "123", "right": true, "finish": "stop", "tokens": 553, "seconds": 9.7, "reply": "Answer: 31"}
+{"id": "124", "right": true, "finish": "stop", "tokens": 517, "seconds": 11.2, "reply": "It needs 40 percentage points to reach 100%. At 3 minutes per percentage point, that takes 40 × 3 = 120 minutes = 2 hours.\n\nAnswer: 2"}
+{"id": "125", "right": true, "finish": "stop", "tokens": 253, "seconds": 5.4, "reply": "Answer: 14"}
+{"id": "126", "right": true, "finish": "stop", "tokens": 932, "seconds": 19.8, "reply": "Last trip rewards: $80 ÷ $20 = $4 off.\n\nThis trip: $43 − $4 rewards − $8 coupon = $31.\n\nAnswer: 31"}
+{"id": "127", "right": true, "finish": "stop", "tokens": 1403, "seconds": 27.5, "reply": "Job A gross pay: \\(15 \\times 2000 = 30000\\). Net pay after 20% tax: \\(30000 \\times 0.80 = 24000\\).\n\nJob B income after property tax: \\(42000 - 6000 = 36000\\). Income tax: \\(36000 \\times 0.10 = 3600\\). Net pay: \\(36000 - 3600 = 32400\\).\n\nDifference: \\(32400 - 24000 = 8400\\).\n\nAnswer: 8400"}
+{"id": "128", "right": true, "finish": "stop", "tokens": 246, "seconds": 5.4, "reply": "Answer: 44"}
+{"id": "129", "right": true, "finish": "stop", "tokens": 468, "seconds": 9.2, "reply": "Furniture United: 1,350 + 6 × 350 = 3,450  \nCozy Homes: 1,100 + 9 × 250 = 3,350  \nDifference: 3,450 − 3,350 = 100\n\nAnswer: 100"}
+{"id": "130", "right": true, "finish": "stop", "tokens": 1670, "seconds": 36.7, "reply": "Answer: 6"}
+{"id": "131", "right": true, "finish": "stop", "tokens": 436, "seconds": 9.0, "reply": "Answer: 310"}
+{"id": "132", "right": true, "finish": "stop", "tokens": 508, "seconds": 9.6, "reply": "Initial value: 8 × $8 = $64  \nAfter 50% increase: $64 × 1.5 = $96  \nAfter 25% decrease: $96 × 0.75 = $72  \n\nAnswer: 72"}
+{"id": "133", "right": true, "finish": "stop", "tokens": 1013, "seconds": 21.5, "reply": "Answer: 1"}
+{"id": "134", "right": true, "finish": "stop", "tokens": 446, "seconds": 8.3, "reply": "Let each of the two equal larger groups have \\(x\\) students. Then the smallest group has \\(x-10\\).\n\n\\[\nx+x+(x-10)=200\n\\]\n\\[\n3x-10=200 \\Rightarrow 3x=210 \\Rightarrow x=70\n\\]\n\nSo the smallest group has \\(70-10=60\\) students.\n\nAnswer: 60"}
+{"id": "135", "right": true, "finish": "stop", "tokens": 381, "seconds": 8.4, "reply": "Answer: 160"}
+{"id": "136", "right": false, "finish": "stop", "tokens": 2817, "seconds": 61.1, "reply": "Answer: 6"}
+{"id": "137", "right": true, "finish": "stop", "tokens": 1006, "seconds": 17.0, "reply": "Pink frog = 50  \nBlue beetle = 50  \nGreen toad = 50  \nYellow snake = 60  \nRed bird = 30  \n\nAnimals total = 50 + 50 + 50 + 60 + 30 = 240  \nContainer = 20  \nTotal = 260\n\nAnswer: 260"}
+{"id": "138", "right": true, "finish": "stop", "tokens": 551, "seconds": 11.6, "reply": "Answer: 87"}
+{"id": "139", "right": true, "finish": "stop", "tokens": 628, "seconds": 12.7, "reply": "Answer: 180000"}
+{"id": "140", "right": true, "finish": "stop", "tokens": 415, "seconds": 8.1, "reply": "Lindsay washes 10 pairs = 20 socks, plus 15 loose socks, for 35 socks total.  \nShe missed 50 − 35 = 15 socks.\n\nAnswer: 15"}
+{"id": "141", "right": true, "finish": "stop", "tokens": 350, "seconds": 7.0, "reply": "Answer: 21"}
+{"id": "142", "right": false, "finish": "stop", "tokens": 8280, "seconds": 190.3, "reply": "Using simple annual interest:  \nInterest = \\(3650 \\times 0.10 \\times \\frac{5}{12} = 152.0833\\)  \nTotal repayment = \\(3650 + 152.0833 = 3802.0833\\)  \nMonthly payment = \\(3802.0833 \\div 5 = 760.4167 \\approx 760.42\\)\n\nAnswer: 760.42"}
+{"id": "143", "right": true, "finish": "stop", "tokens": 526, "seconds": 10.6, "reply": "Cho hiked 14 × 8 = 112 km. Chloe hiked 9 × 5 = 45 km. Difference: 112 − 45 = 67 km.\n\nAnswer: 67"}
+{"id": "144", "right": true, "finish": "stop", "tokens": 796, "seconds": 16.5, "reply": "Answer: 350"}
+{"id": "145", "right": true, "finish": "stop", "tokens": 493, "seconds": 10.5, "reply": "Total cups: 3 × 12 = 36 cups  \nTotal revenue: 36 × $1 = $36  \nTotal profit: $36 − $18 = $18  \nHours to sell all: 36 ÷ 4 = 9 hours  \nProfit per hour: $18 ÷ 9 = $2\n\nAnswer: 2"}
+{"id": "146", "right": true, "finish": "stop", "tokens": 296, "seconds": 6.3, "reply": "Answer: 32"}
+{"id": "147", "right": true, "finish": "stop", "tokens": 681, "seconds": 13.7, "reply": "There are 26 female choir members. Half of them couldn’t make it, so 13 performed. Adding the 3 teachers gives 16 performers.\n\nAnswer: 16"}
+{"id": "148", "right": true, "finish": "stop", "tokens": 414, "seconds": 8.4, "reply": "His average is (65 + 94 + 81 + 86 + 74) ÷ 5 = 400 ÷ 5 = 80.\n\nAnswer: 80"}
+{"id": "149", "right": true, "finish": "stop", "tokens": 556, "seconds": 12.5, "reply": "6 erasers cost $12 and 8 pencils cost $24, so the total is $36.\n\nAnswer: 36"}
+{"id": "150", "right": true, "finish": "stop", "tokens": 515, "seconds": 10.8, "reply": "Answer: 88"}
+{"id": "151", "right": true, "finish": "stop", "tokens": 545, "seconds": 10.5, "reply": "Each ride costs 2 tickets × $2 = $4. For 9 rides, Dasha pays 9 × $4 = $36. David pays $30 for the bracelet, so he saves $36 − $30 = $6.\n\nAnswer: 6"}
+{"id": "152", "right": true, "finish": "stop", "tokens": 670, "seconds": 15.2, "reply": "Total gifts = 6 + 4 + 2 = 12.  \nRibbon per bow = 144 ÷ 12 = 12 inches.\n\nAnswer: 12"}
+{"id": "153", "right": true, "finish": "stop", "tokens": 495, "seconds": 10.7, "reply": "The ratio has \\(5+6=11\\) parts.  \nEach part is \\(165 \\div 11 = 15\\).  \nSam has 1 more part than Betty, so \\(1 \\times 15 = 15\\).\n\nAnswer: 15"}
+{"id": "154", "right": true, "finish": "stop", "tokens": 530, "seconds": 11.0, "reply": "Netflix: $10  \nHulu + Disney+ bundle: ($10 + $10) × 80% = $16  \nTotal streaming cost: $10 + $16 = $26  \n\nSavings: $60 − $26 = $34\n\nAnswer: 34"}
+{"id": "155", "right": true, "finish": "stop", "tokens": 510, "seconds": 10.8, "reply": "Answer: 20"}
+{"id": "156", "right": true, "finish": "stop", "tokens": 845, "seconds": 17.5, "reply": "Answer: 92"}
+{"id": "157", "right": true, "finish": "stop", "tokens": 451, "seconds": 9.3, "reply": "Erica started with 20 + 2 × 15 = 50 cards.\nAfter passing out 24 + 5 = 29 cards, she had 50 − 29 = 21 cards.\nAfter receiving 17 cards, she had 21 + 17 = 38 cards.\n\nAnswer: 38"}
+{"id": "158", "right": true, "finish": "stop", "tokens": 774, "seconds": 16.2, "reply": "Bill gets \\( \\frac{1}{3} \\times 12 = 4\\) slices.  \nMark gets \\( \\frac{1}{4} \\times 12 = 3\\) slices.  \nAfter Jenny eats 2 slices: \\(12 - 4 - 3 - 2 = 3\\).\n\nAnswer: 3"}
+{"id": "159", "right": true, "finish": "stop", "tokens": 458, "seconds": 11.0, "reply": "Answer: 25"}
+{"id": "160", "right": true, "finish": "stop", "tokens": 737, "seconds": 14.4, "reply": "Each container has 15 ÷ 5 = 3 gallons.\n\nJosey needed 1/4 of one container: 3 × 1/4 = 3/4 gallon.\n\nSince 1 gallon = 8 pints, 3/4 × 8 = 6 pints.\n\nAnswer: 6"}
+{"id": "161", "right": true, "finish": "stop", "tokens": 4301, "seconds": 103.6, "reply": "1% of $5 is 5¢, so he spent 495¢. The chips cost 3 × 40¢ = 120¢, leaving 375¢ for candy bars. 375¢ ÷ 75¢ = 5.\n\nAnswer: 5"}
+{"id": "162", "right": true, "finish": "stop", "tokens": 390, "seconds": 8.7, "reply": "Answer: 5"}
+{"id": "163", "right": true, "finish": "stop", "tokens": 611, "seconds": 14.5, "reply": "Answer: 15"}
+{"id": "164", "right": true, "finish": "stop", "tokens": 635, "seconds": 13.9, "reply": "Answer: 7"}
+{"id": "165", "right": true, "finish": "stop", "tokens": 1003, "seconds": 21.6, "reply": "Doubled onions: 2 × 2 = 4 pounds  \nOnion cost: 4 × $2 = $8  \nBeef stock cost: 2 × $2 = $4  \nTotal cost: $8 + $4 = $12  \nCost per serving: $12 ÷ 6 = $2\n\nAnswer: 2"}
+{"id": "166", "right": true, "finish": "stop", "tokens": 628, "seconds": 13.5, "reply": "Answer: 17"}
+{"id": "167", "right": true, "finish": "stop", "tokens": 574, "seconds": 12.9, "reply": "Answer: 98"}
+{"id": "168", "right": true, "finish": "stop", "tokens": 502, "seconds": 10.6, "reply": "Elizabeth bought 3 packs = 60 beads. Margareth bought 7 packs = 140 beads. Difference = 80 beads.\n\nAnswer: 80"}
+{"id": "169", "right": true, "finish": "stop", "tokens": 430, "seconds": 9.6, "reply": "Answer: 49"}
+{"id": "170", "right": true, "finish": "stop", "tokens": 1326, "seconds": 30.1, "reply": "Jon’s total time was \\(40 + 80 + 50 = 170\\) minutes.\n\nSince Jon won by 10 minutes, James’s total was \\(170 + 10 = 180\\) minutes.\n\nJames’s swim was 10% faster, so \\(90\\%\\) of 40 minutes: \\(36\\) minutes.  \nJames’s bike was \\(80 + 5 = 85\\) minutes.\n\nSo James’s run was \\(180 - 36 - 85 = 59\\) minutes.\n\nAnswer: 59"}
+{"id": "171", "right": true, "finish": "stop", "tokens": 519, "seconds": 10.9, "reply": "Movie C = 1.25 × 60 = 75 minutes.\nMovie B = 75 + 5 = 80 minutes.\nMovie A = 80 ÷ 4 = 20 minutes.\n\nAnswer: 20"}
+{"id": "172", "right": true, "finish": "stop", "tokens": 1247, "seconds": 29.9, "reply": "Answer: 6"}
+{"id": "173", "right": true, "finish": "stop", "tokens": 508, "seconds": 11.0, "reply": "4 dozen eggs = 48 eggs, plus 2 loose eggs = 50 eggs.  \n50 eggs ÷ 5 eggs per glass = 10 glasses.  \n10 glasses ÷ 5 glasses per tray = 2 trays.\n\nAnswer: 2"}
+{"id": "174", "right": true, "finish": "stop", "tokens": 364, "seconds": 8.1, "reply": "Answer: 5"}
+{"id": "175", "right": true, "finish": "stop", "tokens": 839, "seconds": 19.0, "reply": "Revenue from Monday: \\(17 \\times 20 = 340\\)\n\nRemaining sneakers: \\(48 - 17 = 31\\)\n\nRevenue from the rest: \\(31 \\times 25 = 775\\)\n\nTotal revenue: \\(340 + 775 = 1115\\)\n\nProfit: \\(1115 - 576 = 539\\)\n\nAnswer: 539"}
+{"id": "176", "right": true, "finish": "stop", "tokens": 412, "seconds": 9.7, "reply": "Six packets: 6 × 8 = 48  \nFour packets: 4 × 16 = 64  \nTotal: 48 + 64 = 112\n\nAnswer: 112"}
+{"id": "177", "right": true, "finish": "stop", "tokens": 1287, "seconds": 29.6, "reply": "Super ticket with popcorn and soda: $20 + $1 = $21.\n\nSaving $2 means the regular option cost $21 − $2 = $19.\n\nRegular option: $12 + popcorn + $3 = $19, so popcorn = $4.\n\nAnswer: 4"}
+{"id": "178", "right": true, "finish": "stop", "tokens": 646, "seconds": 15.2, "reply": "Answer: 11050"}
+{"id": "179", "right": true, "finish": "stop", "tokens": 362, "seconds": 8.8, "reply": "Total distance: \\(60 \\times 2 + 30 \\times 1 = 150\\) miles.  \nTotal time: \\(2 + 1 = 3\\) hours.  \nAverage speed: \\(150 \\div 3 = 50\\) mph.\n\nAnswer: 50"}
+{"id": "180", "right": true, "finish": "stop", "tokens": 518, "seconds": 11.4, "reply": "Each meal for all horses: 4 × 5 = 20 pounds  \nEach day: 20 × 2 = 40 pounds  \nFive days: 40 × 5 = 200 pounds  \nBags needed: 200 ÷ 50 = 4\n\nAnswer: 4"}
+{"id": "181", "right": true, "finish": "stop", "tokens": 441, "seconds": 10.0, "reply": "Two thirds of 27 is 18 Pomeranians. One third of 18 is 6.\n\nAnswer: 6"}
+{"id": "182", "right": true, "finish": "stop", "tokens": 421, "seconds": 9.7, "reply": "\\[\n\\frac{-48 + 21 + (-3)}{3} = \\frac{-30}{3} = -10\n\\]\n\nAnswer: -10"}
+{"id": "183", "right": true, "finish": "stop", "tokens": 392, "seconds": 9.5, "reply": "Answer: 4"}
+{"id": "184", "right": true, "finish": "stop", "tokens": 417, "seconds": 9.1, "reply": "Answer: 16"}
+{"id": "185", "right": true, "finish": "stop", "tokens": 160, "seconds": 4.4, "reply": "Answer: 32"}
+{"id": "186", "right": true, "finish": "stop", "tokens": 854, "seconds": 20.0, "reply": "Two packs contain 8 razors. With buy one get one free, the two packs cost $4.00, and after the $2.00 coupon the total is $2.00. So each razor costs $2.00 ÷ 8 = 25 cents.\n\nAnswer: 25"}
+{"id": "187", "right": true, "finish": "stop", "tokens": 6143, "seconds": 163.5, "reply": "Each tier adds one cheerleader’s height: 64 + 64 + 64 + 60 = 252 inches = 21 feet.\n\nAnswer: 21"}
+{"id": "188", "right": true, "finish": "stop", "tokens": 1144, "seconds": 26.7, "reply": "Answer: 200"}
+{"id": "189", "right": true, "finish": "stop", "tokens": 576, "seconds": 13.6, "reply": "In four years, Angela will be \\(3 \\times 14 = 42\\). So right now she is \\(42 - 4 = 38\\).\n\nAnswer: 38"}
+{"id": "190", "right": true, "finish": "stop", "tokens": 559, "seconds": 12.3, "reply": "Answer: 112"}
+{"id": "191", "right": true, "finish": "stop", "tokens": 538, "seconds": 12.9, "reply": "Answer: 40"}
+{"id": "192", "right": true, "finish": "stop", "tokens": 506, "seconds": 10.9, "reply": "Let \\(g\\) be the number of guests.\n\nFirst venue: \\(200 + 5g\\)  \nSecond venue: \\(25g\\)\n\nSet them equal:\n\n\\[\n200 + 5g = 25g\n\\]\n\n\\[\n200 = 20g\n\\]\n\n\\[\ng = 10\n\\]\n\nAnswer: 10"}
+{"id": "193", "right": true, "finish": "stop", "tokens": 420, "seconds": 8.5, "reply": "Let David’s count be \\(d\\). Then Lily found \\(d+7\\), and Bodhi found \\(2d\\).\n\n\\(d + (d+7) + 2d = 43\\)  \n\\(4d + 7 = 43\\)  \n\\(d = 9\\)\n\nLily found \\(9+7=16\\) insects.\n\nAnswer: 16"}
+{"id": "194", "right": true, "finish": "stop", "tokens": 330, "seconds": 6.9, "reply": "Together they used:\n\n\\[\n\\frac14+\\frac12=\\frac34\n\\]\n\nof a skein.\n\n\\[\n\\frac34 \\times 364 = 273\n\\]\n\nAnswer: 273"}
+{"id": "195", "right": true, "finish": "stop", "tokens": 755, "seconds": 16.4, "reply": "Answer: 26"}
+{"id": "196", "right": true, "finish": "stop", "tokens": 383, "seconds": 8.7, "reply": "Answer: 18"}
+{"id": "197", "right": true, "finish": "stop", "tokens": 1093, "seconds": 23.6, "reply": "The grape gum cost $2, and the green apple gum cost half of that, $1.\n\nSo the two strawberry packs cost $7 - $2 - $1 = $4, meaning each strawberry pack cost $4 ÷ 2 = $2.\n\nAnswer: 2"}
+{"id": "198", "right": true, "finish": "stop", "tokens": 2249, "seconds": 54.8, "reply": "The 2 x 8 is cheaper per stick: 400 sticks for $6 beats 200 sticks for $4. With $24, Frederick can buy 4 of them, making 4 × 400 = 1600 sticks.\n\nAnswer: 1600"}
+{"id": "199", "right": true, "finish": "stop", "tokens": 735, "seconds": 17.2, "reply": "Each dog needs 4 snowshoes, which is 2 pairs.  \nFor 6 dogs: 6 × 2 = 12 pairs.  \nCost: 12 × $12 = $144.\n\nAnswer: 144"}

@@ -12,7 +12,12 @@ if lsof -nP -iTCP:"$PORT" -sTCP:LISTEN >/dev/null 2>&1; then die "port $PORT is 
 
 # free, inactive, speculative and purgeable pages: what macOS can hand over without swapping
 page=$(sysctl -n hw.pagesize)
-free=$(vm_stat | awk -v p="$page" '/Pages (free|inactive|speculative|purgeable)/ {gsub(/\./, "", $NF); n += $NF} END {printf "%d", n * p / 2^30}')
+spare() { vm_stat | awk -v p="$page" '/Pages (free|inactive|speculative|purgeable)/ {gsub(/\./, "", $NF); n += $NF} END {printf "%d", n * p / 2^30}'; }
+for _ in $(seq 30); do   # a server stopped a moment ago gives its memory back slowly
+  free=$(spare)
+  [[ "$free" -lt "$MIN_FREE_GIB" ]] || break
+  sleep 2
+done
 [[ "$free" -ge "$MIN_FREE_GIB" ]] || die "only $free GiB of memory to spare, $MIN_FREE_GIB needed: close other models and apps, or lower CONTEXT and MIN_FREE_GIB"
 
 args=(serve "$MODEL_DIR" --host "$HOST" --port "$PORT" --context "$CONTEXT" --name "$SERVED_NAME")
