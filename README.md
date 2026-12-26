@@ -71,7 +71,7 @@ Thinking on, at Tencent's sampling (temperature 0.9, top-p 1), one try a questio
 
 - An answer gets 16,384 tokens, thinking included. One that runs out counts as wrong.
 - These are samples: with 100 or 200 questions, a score can be several points off either way.
-- Tencent's card has no scores for this setting, so there is nothing to compare with directly.
+- Tencent's card has no thinking-on scores for these tests, only the base model's. On MMLU-Pro that is 71.1, with five examples in the prompt.
 
 Against an all-4-bit pack, to see what the 3-bit experts cost:
 
