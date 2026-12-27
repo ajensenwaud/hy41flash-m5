@@ -56,7 +56,16 @@ Greedy, one conversation, thinking off, at the end of each fill, with the server
 
 - The same prompt gives the same answer, read fresh or reused, with the drafter or without.
 - Speeds move with the text: the drafter guesses code well and prose badly.
-- Measured after a night of non-stop use. The Mac slows under sustained load, then recovers.
+- The table is the slow case: measured after a night of non-stop use.
+
+After ten minutes' rest the same 1M server is faster (average of two runs):
+
+| Context | Writing code | Short answer | Prose | Drafter off | Reading the stretch up to there |
+|---|---|---|---|---|---|
+| 32K | 70 tok/s | 45 tok/s | 39 tok/s | 31 tok/s | 602 and 772 tok/s |
+| 128K | 70 tok/s | 47 tok/s | 44 tok/s | 30 tok/s | 800 tok/s |
+
+A 256K window writes no faster, and reads no faster at 128K. It only saves memory.
 
 ## Quality
 

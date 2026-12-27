@@ -1,0 +1,36 @@
+== context 1048576 12:28
+32000 read 31952 new tokens in 53.1 s = 602 tok/s, found it: True
+32000 code: drafter 69.6, without 31.0 tok/s, same words True
+32000 short: drafter 45.1, without 30.7 tok/s, same words True
+32000 prose: drafter 38.8, without 31.1 tok/s, same words True
+128000 read 96022 new tokens in 120.3 s = 798 tok/s, found it: True
+128000 code: drafter 68.9, without 30.1 tok/s, same words True
+128000 short: drafter 46.7, without 30.1 tok/s, same words True
+128000 prose: drafter 43.6, without 30.0 tok/s, same words True
+== context 262144 12:44
+32000 read 31952 new tokens in 38.6 s = 828 tok/s, found it: True
+32000 code: drafter 68.4, without 31.0 tok/s, same words True
+32000 short: drafter 46.2, without 30.4 tok/s, same words True
+32000 prose: drafter 39.2, without 31.1 tok/s, same words True
+128000 read 96022 new tokens in 118.9 s = 808 tok/s, found it: True
+128000 code: drafter 66.7, without 30.2 tok/s, same words True
+128000 short: drafter 46.5, without 28.3 tok/s, same words True
+128000 prose: drafter 41.3, without 30.3 tok/s, same words True
+== context 262144 12:59
+32000 read 31952 new tokens in 38.5 s = 830 tok/s, found it: True
+32000 code: drafter 69.9, without 31.0 tok/s, same words True
+32000 short: drafter 47.3, without 29.5 tok/s, same words True
+32000 prose: drafter 39.2, without 31.1 tok/s, same words True
+128000 read 96022 new tokens in 120.7 s = 796 tok/s, found it: True
+128000 code: drafter 66.9, without 30.1 tok/s, same words True
+128000 short: drafter 47.7, without 26.4 tok/s, same words True
+128000 prose: drafter 40.6, without 30.1 tok/s, same words True
+== context 1048576 13:16
+32000 read 31952 new tokens in 41.4 s = 772 tok/s, found it: True
+32000 code: drafter 70.7, without 30.9 tok/s, same words True
+32000 short: drafter 44.4, without 30.5 tok/s, same words True
+32000 prose: drafter 39.0, without 31.0 tok/s, same words True
+128000 read 96022 new tokens in 119.8 s = 802 tok/s, found it: True
+128000 code: drafter 70.7, without 30.1 tok/s, same words True
+128000 short: drafter 46.6, without 30.1 tok/s, same words True
+128000 prose: drafter 43.7, without 30.0 tok/s, same words True
