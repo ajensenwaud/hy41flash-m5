@@ -1,6 +1,6 @@
 # Hy4.1-flash on one M5 Max with TensorFold
 
-Tencent's Hy4.1-flash (42 layers, 512 experts a layer) on a single 128 GB M6 Max. 1M context, includes drafter.
+Tencent's Hy4.1-flash (42 layers, 512 experts a layer) on a single 128 GB M5 Max. 1M context, includes drafter.
 
 Model: [ajensenwaud/Hy4.1-flash-EXL3-3.5-MLX4](https://huggingface.co/ajensenwaud/Hy4.1-flash-EXL3-3.5-MLX4).
 
