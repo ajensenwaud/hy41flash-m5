@@ -4,9 +4,11 @@ Tencent's Hy4.1-flash (42 layers, 512 experts a layer) on a single 128 GB MacBoo
 drafter and a 1M context window.
 
 Status: working. TensorFold is taking the engine changes piece by piece: the experts are in
-([#11954](https://github.com/ashhart/TensorFold/pull/11954)), the drafter
-([#11955](https://github.com/ashhart/TensorFold/pull/11955)) and 1M context
-([#12007](https://github.com/ashhart/TensorFold/pull/12007)) are in review. Until the rest lands, this recipe builds
+([#11954](https://github.com/ashhart/TensorFold/pull/11954)). In review: the drafter
+([#11955](https://github.com/ashhart/TensorFold/pull/11955)), 1M context
+([#12007](https://github.com/ashhart/TensorFold/pull/12007)), faster reading
+([#12191](https://github.com/ashhart/TensorFold/pull/12191), [#12192](https://github.com/ashhart/TensorFold/pull/12192))
+and images ([#12193](https://github.com/ashhart/TensorFold/pull/12193)). Until they land, this recipe builds
 [a branch](https://github.com/ajensenwaud/TensorFold/tree/hy41-flash-exl3) with all of it.
 
 The model: [ajensenwaud/Hy4.1-flash-EXL3-3.5-MLX4](https://huggingface.co/ajensenwaud/Hy4.1-flash-EXL3-3.5-MLX4).
