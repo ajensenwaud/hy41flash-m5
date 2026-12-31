@@ -103,4 +103,35 @@ with tempfile.TemporaryDirectory() as tmp:
         worst, snr = np.abs(back - w).max() / np.abs(s).max(), 10 * np.log10((w**2).sum() / ((w - back) ** 2).sum())
         print(f"4-bit {name}: worst error {worst:.2f} steps, snr {snr:.1f} dB")
         assert worst < 1.1 and snr > 18, name
+
+    tables, full = Path(tmp) / "tables", Path(tmp) / "full"
+    tables.mkdir()
+    table = L + "engram_layer.multi_head_embedding.embedding.trellis"
+    head = json.dumps({table: {"dtype": "I16", "shape": [1000, 31], "data_offsets": [0, 62000]}}).encode()
+    head += b" " * (-(8 + len(head)) % 64)
+    (tables / "engram.layers.0.safetensors").write_bytes(struct.pack("<Q", len(head)) + head + rng.bytes(62000))
+    run = [sys.executable, str(Path(mp.__file__)), str(src), str(full), "--exl3", "--tables"]
+    assert "no table at" in subprocess.run(run + [tmp], capture_output=True, text=True).stderr
+    subprocess.run(run + [str(tables), "--experts", str(pack)], check=True)
+    names = json.loads((full / "model.safetensors.index.json").read_text())["weight_map"]
+    assert not [n for n in names if n.endswith((".scales", ".biases"))], "MLX left in the EXL3 pack"
+    config = json.loads((full / "config.json").read_text())
+    assert "quantization" not in config and config["quantization_config"]["quant_method"] == "exl3"
+    assert names[table] == "engram.layers.0.safetensors" and len(read(full, table)[2]) == 62000
+    for part in ("trellis", "suh", "svh", "mul1"):
+        name = f"{L}mlp.experts.3.up_proj.{part}"
+        assert read(full, name) == read(pack, name), name
+    for name in ("model.embed_tokens.weight", L + "mlp.gate.weight", "model.dfly_layers.0.self_attn.q_a_proj.weight"):
+        assert read(full, name) == ("BF16", list(want[name].shape), mp.to_bf16(want[name]).tobytes()), name
+    for name in ("lm_head", L + "self_attn.q_a_proj", L + "mlp.shared_experts.up_proj"):
+        w = want[name + ".weight"]
+        dtype, shape, trellis = read(full, name + ".trellis")
+        n = mp.padded(len(w))
+        assert dtype == "I16" and shape == [w.shape[1] // 16, n // 16, 64], (name, shape)
+        back = dequantize_exl3(trellis, read(full, name + ".suh")[2], read(full, name + ".svh")[2], k_pad=w.shape[1],
+                               n_pad=n, bits=4, codebook="mul1", transpose_nk=True)
+        back = np.asarray(back).reshape(n, w.shape[1])[: len(w)]
+        snr = 10 * np.log10((w**2).sum() / ((w - back) ** 2).sum())
+        print(f"EXL3 {name}: snr {snr:.1f} dB")
+        assert snr > 20, (name, snr)
 print("ok")

@@ -17,7 +17,7 @@ fi
 cd "$TF_DIR"
 if [[ "$(git rev-parse HEAD)" != "$TF_REV" ]]; then
   [[ -z "$(git status --porcelain)" ]] || die "$TF_DIR has changes of its own: commit them, or set TF_DIR to another folder"
-  git cat-file -e "$TF_REV^{commit}" 2>/dev/null || git fetch -q origin "$TF_REF"
+  git cat-file -e "$TF_REV^{commit}" 2>/dev/null || git fetch -q "$TF_REPO" "$TF_REF"
   git checkout -q --detach "$TF_REV"
 fi
 if [[ ! -e "$XGRAMMAR_DIR/.git" ]]; then

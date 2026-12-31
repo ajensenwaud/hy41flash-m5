@@ -1,11 +1,14 @@
-"""Make the Hy4.1-flash pack: EXL3 experts, 8-bit MLX for the other large weights, the rest copied as is.
+"""Make a Hy4.1-flash pack: EXL3 experts, 8-bit MLX for the other large weights, the rest copied as is.
 
 - Writes one file a layer. Finished files are skipped, so a stopped run picks up where it left off.
-- --follow waits for shards that are still downloading.
+- --follow waits for shards and tables that are still downloading.
 - Experts average 3.5 bits: every down matrix and a quarter of the gate/up pairs at 4 bits, the rest at 3.
 - No calibration data yet, so this is the baseline pack.
 - --mlx4 makes a plain 4-bit MLX pack instead, to compare against: it runs on TensorFold's original expert path.
-- Usage: TF=<TensorFold tree> python3 tools/make_pack.py <model dir> <pack dir> [--follow] [--layers 0,14] [--mlx4]
+- --exl3 makes the pack without MLX: 4-bit EXL3 for the other large weights, 5-bit EXL3 lookup tables (--tables, a
+  folder of engram.layers.N.safetensors), Tencent's BF16 for the rest. --experts takes a finished pack's EXL3 experts.
+- Usage: TF=<TensorFold tree> python3 tools/make_pack.py <model dir> <pack dir> [--follow] [--layers 0,14]
+  [--mlx4 | --exl3 --tables <dir> [--experts <pack>]]
 """
 import argparse
 import json
@@ -24,6 +27,8 @@ from exl3_quant.bridge import CODEBOOK_MARKERS, Exl3MetalQuantizer  # noqa: E402
 
 BITS = 8  # 4 with --mlx4
 MLX_EXPERTS = False
+EXL3 = False
+DENSE_BITS = 4  # --exl3: every large matrix outside the experts
 SIZES = {"BF16": 2, "F16": 2, "I16": 2, "F32": 4, "I32": 4, "U32": 4}
 LAYER = re.compile(r"model\.layers\.(\d+)\.")
 EXPERTS = re.compile(r"(model\.layers\.\d+\.mlp\.experts)\.(gate_up|down)_proj$")
@@ -35,6 +40,12 @@ AFFINE = re.compile(
     r"|self_attn\.compressed_indexer\.(token_key|query|head_weight)_projection"
     r"|mlp\.(shared_experts\.)?(gate|up|down)_proj|mlp\.routed_expert_(down|up)_proj"
     r"|engram_layer\.(value_proj|key_projs\.\d+)))\.weight$")
+# the matrices --exl3 stores as EXL3; the embedding, kv_b, the indexer and the routers stay BF16, as TensorFold reads them
+DENSE = re.compile(
+    r"^(lm_head|model\.layers\.\d+\.("
+    r"self_attn\.(q_a_proj|q_b_proj|kv_a_proj_with_mqa|linear_gate|o_proj)"
+    r"|mlp\.(shared_experts\.)?(gate|up|down)_proj|mlp\.routed_expert_(down|up)_proj"
+    r"|engram_layer\.(value_proj|key_projs\.\d+)))\.weight$")
 SIDE_FILES = ("tokenizer.json", "tokenizer_config.json", "special_tokens_map.json", "chat_template.jinja",
               "generation_config.json", "processor_config.json", "preprocessor_config.json",
               "video_preprocessor_config.json", "LICENSE")
@@ -42,6 +53,19 @@ SIDE_FILES = ("tokenizer.json", "tokenizer_config.json", "special_tokens_map.jso
 
 def expert_bits(expert, proj):
     return 4 if proj == "down" or expert % 4 == 0 else 3
+
+
+def kind(name):
+    """How a tensor is written: experts, dense (both EXL3), affine (MLX) or copy."""
+    if EXPERTS.match(name):
+        return "affine" if MLX_EXPERTS else "experts"
+    if EXL3:
+        return "dense" if DENSE.match(name) else "copy"
+    return "affine" if AFFINE.match(name) or TABLE.search(name) else "copy"
+
+
+def padded(n):
+    return -(-n // 128) * 128
 
 
 def to_bf16(x):
@@ -108,17 +132,24 @@ class Source:
         return from_bf16(self.raw(name, start, count).view(np.uint16))
 
 
-def layout(src, names):
+def layout(unit):
     """Output tensors of one file, in order: name -> (dtype, shape)."""
     out = {}
-    for name in names:
+    for src, name in unit:
         _, _, dtype, shape = src.entry(name)
-        experts = EXPERTS.match(name)
-        if experts and MLX_EXPERTS:
+        experts, how = EXPERTS.match(name), kind(name)
+        if experts and how == "affine":
             count, rows, k = shape
             out[f"{name}.weight"] = ("U32", [count, rows, k * BITS // 32])
             out[f"{name}.scales"] = ("BF16", [count, rows, k // 64])
             out[f"{name}.biases"] = ("BF16", [count, rows, k // 64])
+        elif how == "dense":
+            n, k = padded(shape[0]), shape[1]
+            base = name[: -len(".weight")]
+            out[f"{base}.trellis"] = ("I16", [k // 16, n // 16, 16 * DENSE_BITS])
+            out[f"{base}.suh"] = ("F16", [k])
+            out[f"{base}.svh"] = ("F16", [n])
+            out[f"{base}.mul1"] = ("I32", [1])
         elif experts:
             count, rows, k = shape
             projs = ("gate", "up") if experts[2] == "gate_up" else ("down",)
@@ -132,7 +163,7 @@ def layout(src, names):
                     out[f"{base}.suh"] = ("F16", [k])
                     out[f"{base}.svh"] = ("F16", [n])
                     out[f"{base}.mul1"] = ("I32", [1])
-        elif AFFINE.match(name) or TABLE.search(name):
+        elif how == "affine":
             group = 32 if TABLE.search(name) else 64
             if shape[1] % group:
                 raise ValueError(f"{name}: width is not whole groups of {group}")
@@ -150,7 +181,7 @@ class Output:
 
     def __init__(self, path, tensors):
         self.path, self.tmp, self.at, self.left = path, path.with_suffix(".tmp"), {}, {}
-        header, end = {"__metadata__": {"format": "mlx"}}, 0
+        header, end = {"__metadata__": {"format": "pt" if EXL3 else "mlx"}}, 0
         for name, (dtype, shape) in tensors.items():
             size = SIZES[dtype] * int(np.prod(shape))
             header[name] = {"dtype": dtype, "shape": shape, "data_offsets": [end, end + size]}
@@ -179,21 +210,32 @@ class Output:
         os.replace(self.tmp, self.path)
 
 
+def write_exl3(out, q, w, bits, prefix):
+    """One [n, k] matrix as an EXL3 tuple; returns its signal-to-noise ratio in dB."""
+    t = q.quantize_layer(w, bits=bits, codebook="mul1", fast_sram=True)
+    marker = struct.pack("<I", CODEBOOK_MARKERS["mul1"][1])
+    for suffix, data in (("trellis", t.trellis_bytes), ("suh", t.suh_bytes), ("svh", t.svh_bytes), ("mul1", marker)):
+        out.put(f"{prefix}.{suffix}", data)
+    return t.stats.snr_db
+
+
+def write_dense(src, out, q, name, stats):
+    n, k = src.entry(name)[3]
+    base = name[: -len(".weight")]
+    snr = write_exl3(out, q, src.values(name, 0, n * k).reshape(n, k), DENSE_BITS, base)
+    stats.append((DENSE_BITS, snr, base))
+
+
 def write_experts(src, out, q, name, stats):
     base, kind = EXPERTS.match(name).groups()
     count, rows, k = src.entry(name)[3]
     projs = ("gate", "up") if kind == "gate_up" else ("down",)
     n = rows // len(projs)
-    marker = struct.pack("<I", CODEBOOK_MARKERS["mul1"][1])
     for e in range(count):
         for side, p in enumerate(projs):
             w = src.values(name, (e * rows + side * n) * k, n * k).reshape(n, k)
             bits = expert_bits(e, p)
-            t = q.quantize_layer(w, bits=bits, codebook="mul1", fast_sram=True)
-            prefix = f"{base}.{e}.{p}_proj"
-            for suffix, data in (("trellis", t.trellis_bytes), ("suh", t.suh_bytes), ("svh", t.svh_bytes), ("mul1", marker)):
-                out.put(f"{prefix}.{suffix}", data)
-            stats.append((bits, t.stats.snr_db, f"{e}.{p}"))
+            stats.append((bits, write_exl3(out, q, w, bits, f"{base}.{e}.{p}_proj"), f"{e}.{p}"))
 
 
 def write_affine(src, out, name):
@@ -217,13 +259,14 @@ def write_copy(src, out, name):
         out.put(name, data, start * SIZES[src.entry(name)[2]])
 
 
-def write_unit(src, q, path, names):
+def write_unit(q, path, unit):
     start = time.time()
-    out, stats = Output(path, layout(src, names)), []
-    for name in names:
-        if EXPERTS.match(name) and not MLX_EXPERTS:
-            write_experts(src, out, q, name, stats)
-        elif EXPERTS.match(name) or AFFINE.match(name) or TABLE.search(name):
+    out, stats = Output(path, layout(unit)), []
+    for src, name in unit:
+        how = kind(name)
+        if how in ("experts", "dense"):
+            (write_experts if how == "experts" else write_dense)(src, out, q, name, stats)
+        elif how == "affine":
             write_affine(src, out, name)
         else:
             write_copy(src, out, name)
@@ -237,7 +280,7 @@ def write_unit(src, q, path, names):
 
 
 def finish(src, dst, files):
-    """The index, the config with its MLX block, and the tokenizer files."""
+    """The index, the config with its quantization block, and the tokenizer files."""
     where, total = {}, 0
     for path in files:
         with open(path, "rb") as f:
@@ -249,7 +292,10 @@ def finish(src, dst, files):
     index = {"metadata": {"total_size": total}, "weight_map": where}
     (dst / "model.safetensors.index.json").write_text(json.dumps(index) + "\n")
     config = json.loads((src.root / "config.json").read_text())
-    config["quantization"] = {"bits": BITS, "group_size": 64, "mode": "affine"}
+    if EXL3:
+        config["quantization_config"] = {"quant_method": "exl3", "bits": 3.5, "head_bits": DENSE_BITS}
+    else:
+        config["quantization"] = {"bits": BITS, "group_size": 64, "mode": "affine"}
     (dst / "config.json").write_text(json.dumps(config, indent=2) + "\n")
     for name in SIDE_FILES:
         if (src.root / name).is_file():
@@ -264,30 +310,57 @@ def main():
     p.add_argument("--follow", action="store_true")
     p.add_argument("--layers")
     p.add_argument("--mlx4", action="store_true")
+    p.add_argument("--exl3", action="store_true")
+    p.add_argument("--tables")
+    p.add_argument("--experts")
     a = p.parse_args()
+    if a.mlx4 and a.exl3 or a.exl3 != bool(a.tables) or a.experts and not a.exl3:
+        p.error("--exl3 goes with --tables and, if wanted, --experts; not with --mlx4")
+    global BITS, MLX_EXPERTS, EXL3
+    EXL3 = a.exl3
     if a.mlx4:
-        global BITS, MLX_EXPERTS
         BITS, MLX_EXPERTS = 4, True
     src, dst = Source(a.model), Path(a.pack)
     dst.mkdir(parents=True, exist_ok=True)
     units = {}
-    for name in src.shard:
+
+    def add(source, name):
         m = LAYER.match(name)
-        units.setdefault(int(m[1]) + 1 if m else 0, []).append(name)
+        units.setdefault(int(m[1]) + 1 if m else 0, []).append((source, name))
+
+    tables = []
+    for name in sorted(src.shard):
+        if EXL3 and TABLE.search(name):
+            tables.append(Path(a.tables) / f"engram.layers.{LAYER.match(name)[1]}.safetensors")
+        elif not (a.experts and EXPERTS.match(name)):
+            add(src, name)
+    if a.experts:
+        made = Source(a.experts)
+        for name in sorted(made.shard):
+            if re.search(r"\.mlp\.experts\.\d+\.", name):
+                add(made, name)
+    missing = [str(t) for t in tables if not t.is_file()]
+    if missing and not a.follow:
+        p.error("no table at " + ", ".join(missing))
     paths = {u: dst / f"model-{u + 1:05d}-of-{len(units):05d}.safetensors" for u in units}
     wanted = {int(x) + 1 for x in a.layers.split(",")} if a.layers else set(units)
     with Exl3MetalQuantizer() as q:
         while True:
             todo = [u for u in sorted(wanted) if not paths[u].is_file()]
-            ready = [u for u in todo if src.ready(units[u])]
+            ready = [u for u in todo if all(s.ready([n]) for s, n in units[u])]
             if not todo or not (ready or a.follow):
                 break
             if ready:
-                write_unit(src, q, paths[ready[0]], sorted(units[ready[0]]))
+                write_unit(q, paths[ready[0]], units[ready[0]])
             else:
                 time.sleep(30)
     if all(f.is_file() for f in paths.values()):
-        finish(src, dst, [paths[u] for u in sorted(paths)])
+        for t in tables:
+            while not t.is_file():
+                time.sleep(30)
+            if not (dst / t.name).is_file():
+                shutil.copy2(t, dst / t.name)
+        finish(src, dst, [paths[u] for u in sorted(paths)] + [dst / t.name for t in tables])
     else:
         print(f"{sum(not f.is_file() for f in paths.values())} of {len(paths)} files still to make")
 

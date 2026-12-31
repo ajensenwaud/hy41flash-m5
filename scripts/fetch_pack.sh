@@ -5,6 +5,8 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 source scripts/config.sh
 
+[[ -n "$PACK_REV" ]] || die "$PACK_REPO is not on Hugging Face yet: make it with tools/make_pack.py"
+
 list=$(curl -fsSL "https://huggingface.co/api/models/$PACK_REPO/revision/$PACK_REV?blobs=true" |
   jq -r '.siblings[] | [.rfilename, .size, (.lfs.sha256 // "-")] | @tsv') || die "cannot read $PACK_REPO on Hugging Face"
 [[ -n "$list" ]] || die "$PACK_REPO has no files at $PACK_REV"

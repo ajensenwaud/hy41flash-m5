@@ -1,0 +1,18 @@
+== exl3
+32000 read 31952 new tokens in 41.5 s = 770 tok/s, found it: True
+32000 code: drafter 63.1, without 26.6 tok/s, same words True
+32000 short: drafter 46.2, without 26.8 tok/s, same words True
+32000 prose: drafter 35.9, without 26.6 tok/s, same words True
+128000 read 96022 new tokens in 134.4 s = 714 tok/s, found it: True
+128000 code: drafter 63.6, without 26.4 tok/s, same words True
+128000 short: drafter 46.0, without 26.4 tok/s, same words True
+128000 prose: drafter 39.6, without 26.4 tok/s, same words True
+== mlx
+32000 read 31952 new tokens in 46.2 s = 691 tok/s, found it: True
+32000 code: drafter 62.6, without 28.4 tok/s, same words True
+32000 short: drafter 51.4, without 28.7 tok/s, same words True
+32000 prose: drafter 39.5, without 28.6 tok/s, same words True
+128000 read 96022 new tokens in 149.2 s = 643 tok/s, found it: True
+128000 code: drafter 62.3, without 27.6 tok/s, same words True
+128000 short: drafter 40.9, without 28.0 tok/s, same words True
+128000 prose: drafter 37.0, without 27.9 tok/s, same words True

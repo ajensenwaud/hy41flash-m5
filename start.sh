@@ -6,7 +6,7 @@ source scripts/config.sh
 
 running && die "already running (pid $pid): ./stop.sh first"
 [[ -x "$SERVER" ]] || die "no server at $SERVER: run scripts/prepare.sh"
-[[ -f "$MODEL_DIR/config.json" ]] || die "no model in $MODEL_DIR: run scripts/fetch_pack.sh"
+[[ -f "$MODEL_DIR/config.json" ]] || die "no $WEIGHTS weights in $MODEL_DIR: run WEIGHTS=$WEIGHTS scripts/fetch_pack.sh"
 if lsof -nP -iTCP:"$PORT" -sTCP:LISTEN >/dev/null 2>&1; then die "port $PORT is taken"; fi
 [[ "$HOST" == 127.0.0.1 || -n "$API_KEY" ]] || die "HOST=$HOST opens the server to the network: set API_KEY"
 
@@ -31,9 +31,9 @@ export TF_HY4_DRAFT_BITS="$DRAFT_BITS"
 mkdir -p "$RUN_DIR"
 nohup "$SERVER" "${args[@]}" > "$LOG_FILE" 2>&1 &
 echo $! > "$PID_FILE"
-log "loading $SERVED_NAME (log: $LOG_FILE)"
+log "loading $SERVED_NAME, $WEIGHTS weights (log: $LOG_FILE)"
 while ! curl -sf "http://127.0.0.1:$PORT/health" >/dev/null 2>&1; do
   running || { tail -5 "$LOG_FILE" >&2; rm -f "$PID_FILE"; die "the server stopped while loading"; }
   sleep 2
 done
-log "ready: http://$HOST:$PORT/v1, model $SERVED_NAME, $CONTEXT tokens of context"
+log "ready: http://$HOST:$PORT/v1, model $SERVED_NAME ($WEIGHTS), $CONTEXT tokens of context"
