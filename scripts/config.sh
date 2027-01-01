@@ -10,7 +10,7 @@
 #   mlx   EXL3 experts, MLX 4-bit for the rest
 WEIGHTS="${WEIGHTS:-exl3}"
 case "$WEIGHTS" in
-  exl3) pack=Hy4.1-flash-EXL3-3.5      rev="" ;;   # not on Hugging Face yet
+  exl3) pack=Hy4.1-flash-EXL3-3.5      rev=6119d41cb809b02785679c673051ed0459762fe8 ;;
   mlx)  pack=Hy4.1-flash-EXL3-3.5-MLX4 rev=3a951c36e3f437bce8065be89d80ae9c3d659770 ;;
   *) echo "ERROR: WEIGHTS=$WEIGHTS: pick exl3 or mlx" >&2; exit 1 ;;
 esac

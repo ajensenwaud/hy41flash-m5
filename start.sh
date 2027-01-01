@@ -10,9 +10,9 @@ running && die "already running (pid $pid): ./stop.sh first"
 if lsof -nP -iTCP:"$PORT" -sTCP:LISTEN >/dev/null 2>&1; then die "port $PORT is taken"; fi
 [[ "$HOST" == 127.0.0.1 || -n "$API_KEY" ]] || die "HOST=$HOST opens the server to the network: set API_KEY"
 
-# free, inactive, speculative and purgeable pages: what macOS can hand over without swapping
+# free, purgeable and cached-file pages: what macOS can hand over without swapping
 page=$(sysctl -n hw.pagesize)
-spare() { vm_stat | awk -v p="$page" '/Pages (free|inactive|speculative|purgeable)/ {gsub(/\./, "", $NF); n += $NF} END {printf "%d", n * p / 2^30}'; }
+spare() { vm_stat | awk -v p="$page" '/^(Pages (free|purgeable)|File-backed pages)/ {gsub(/\./, "", $NF); n += $NF} END {printf "%d", n * p / 2^30}'; }
 for _ in $(seq 30); do   # a server stopped a moment ago gives its memory back slowly
   free=$(spare)
   [[ "$free" -lt "$MIN_FREE_GIB" ]] || break
